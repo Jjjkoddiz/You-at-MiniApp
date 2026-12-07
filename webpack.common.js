@@ -1,19 +1,19 @@
-const HtmlWebpackPlugin = require('html-webpack-plugin')
-const HtmlWebpackPartialsPlugin = require('html-webpack-partials-plugin')
-const MiniCssExtractPlugin = require('mini-css-extract-plugin')
-const CssMinimizerPlugin = require('css-minimizer-webpack-plugin')
+const HtmlWebpackPlugin = require("html-webpack-plugin");
+const HtmlWebpackPartialsPlugin = require("html-webpack-partials-plugin");
+const MiniCssExtractPlugin = require("mini-css-extract-plugin");
+const CssMinimizerPlugin = require("css-minimizer-webpack-plugin");
 
-const webpack = require('webpack')
-const path = require('path')
+const webpack = require("webpack");
+const path = require("path");
 
 module.exports = {
   entry: {
-    index: './src/index.js',
-    page: './src/page.jsx'
+    index: "./src/index.js",
+    page: "./src/page.jsx",
   },
   output: {
-    filename: '[name].js',
-    path: path.resolve(__dirname, 'docs')
+    filename: "[name].js",
+    path: path.resolve(__dirname, "docs"),
     // clean: true
   },
   module: {
@@ -22,36 +22,36 @@ module.exports = {
         test: /\.(js|jsx)$/i,
         exclude: /node_modules/,
         use: {
-          loader: 'babel-loader',
+          loader: "babel-loader",
           options: {
-            presets: ['@babel/preset-env', '@babel/preset-react']
-          }
-        }
+            presets: ["@babel/preset-env", "@babel/preset-react"],
+          },
+        },
       },
       {
         test: /\.css$/,
         exclude: /node_modules/,
-        use: [MiniCssExtractPlugin.loader, 'css-loader', 'postcss-loader']
+        use: [MiniCssExtractPlugin.loader, "css-loader", "postcss-loader"],
       },
       {
         test: /\.html$/i,
-        loader: 'html-loader'
+        loader: "html-loader",
       },
       {
         test: /\.(png|jpg|jpeg|gif|svg)$/i,
-        type: 'asset/resource',
+        type: "asset/resource",
         generator: {
-          filename: 'images/[hash][ext][query]'
-        }
+          filename: "images/[hash][ext][query]",
+        },
       },
       {
         test: /\.(ttf|otf|woff|woff2)$/i,
-        type: 'asset/resource',
+        type: "asset/resource",
         generator: {
-          filename: 'fonts/[hash][ext][query]'
-        }
-      }
-    ]
+          filename: "fonts/[hash][ext][query]",
+        },
+      },
+    ],
   },
   plugins: [
     new MiniCssExtractPlugin(),
@@ -59,37 +59,45 @@ module.exports = {
     // Landing page
     new HtmlWebpackPlugin({
       hash: true,
-      scriptLoading: 'blocking',
-      template: './src/index.html',
-      filename: './index.html',
-      chunks: ['index']
+      scriptLoading: "blocking",
+      template: "./src/index.html",
+      filename: "./index.html",
+      chunks: ["index"],
+    }),
+
+    new HtmlWebpackPlugin({
+      hash: true,
+      scriptLoading: "blocking",
+      template: "./src/internship.html",
+      filename: "./internship.html",
+      chunks: ["index"],
     }),
 
     // Internal pages
     new HtmlWebpackPlugin({
       hash: true,
-      scriptLoading: 'blocking',
-      template: './src/pages/page.html',
-      filename: './pages/page.html',
-      chunks: ['page']
+      scriptLoading: "blocking",
+      template: "./src/pages/page.html",
+      filename: "./pages/page.html",
+      chunks: ["page"],
     }),
 
     // Partials
     new HtmlWebpackPartialsPlugin([
       {
-        path: path.join(__dirname, './src/partials/analytics.html'),
-        location: 'analytics',
-        template_filename: '*',
-        priority: 'replace'
-      }
-    ])
+        path: path.join(__dirname, "./src/partials/analytics.html"),
+        location: "analytics",
+        template_filename: "*",
+        priority: "replace",
+      },
+    ]),
   ],
   optimization: {
-    minimizer: [new CssMinimizerPlugin()]
+    minimizer: [new CssMinimizerPlugin()],
   },
   resolve: {
     fallback: {
-      stream: require.resolve('stream-browserify')
-    }
-  }
-}
+      stream: require.resolve("stream-browserify"),
+    },
+  },
+};

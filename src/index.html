@@ -1,22 +1,513 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8" />
-    <title>static-site-boilerplate index</title>
-    <analytics></analytics>
-  </head>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>you at — Стажировки</title>
+</head>
+<body class="index">
+<div class="growy-page"><div class="growy-container">
+<header class="miniapp-header"><a class="miniapp-wordmark" href="./index.html">you at</a><span>Стажировки в дизайне</span></header>
 
-  <body class="index">
-    <div class="images">
-      <div class="image" id="bgPNG"></div>
-      <div class="image" id="bgJPG"></div>
-      <div class="image" id="bgSVG"></div>
-      <img src="images/image.png" />
-      <img src="images/image.jpg" />
-      <img src="images/image.svg" />
+
+<main class="internships-page" data-internships>
+
+  <section class="internships-discovery" aria-label="Поиск стажировок">
+    <h1 class="visually-hidden">Найти стажировку</h1>
+    <form class="internships-search" role="search" data-search-form>
+      <button class="internships-search-submit" type="submit" aria-label="Найти стажировки">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="7.2" />
+          <path d="m16 16 5 5" />
+        </svg>
+      </button>
+      <input
+        class="internships-search-input"
+        data-search-input
+        type="text"
+        name="q"
+        aria-label="Поиск по вакансиям"
+        placeholder="Найти стажировку"
+        autocomplete="off"
+        spellcheck="false"
+      >
+    </form>
+
+    <div class="internships-suggestions" aria-label="Быстрые фильтры">
+      <div class="internships-suggestion-row">
+        <button type="button" class="internships-suggestion" data-chip-filter="design" data-chip-value="Коммуникационный">Коммуникационный дизайн</button>
+        <button type="button" class="internships-suggestion" data-chip-filter="design" data-chip-value="Продуктовый">Продуктовый дизайн</button>
+        <button type="button" class="internships-suggestion" data-chip-filter="company" data-chip-value="Яндекс">Яндекс</button>
+      </div>
+      <div class="internships-suggestion-row">
+        <button type="button" class="internships-suggestion" data-chip-filter="format" data-chip-value="Удалённо">Удалённая работа</button>
+        <button type="button" class="internships-suggestion" data-chip-filter="city" data-chip-value="Москва">Москва</button>
+        <button type="button" class="internships-suggestion internships-suggestion--all" data-reset-all>
+          Все вакансии
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 4v15m-6-6 6 6 6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="internships-catalog" aria-label="Каталог вакансий">
+    <div class="internships-mobile-toolbar">
+      <button class="internships-mobile-filters-button" type="button" data-open-mobile-filters aria-controls="internships-filters-panel" aria-expanded="false">
+        Фильтры <span class="internships-mobile-filter-count" data-mobile-filter-count hidden></span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M7 12h10m-7 5h4" /></svg>
+      </button>
     </div>
 
-    <div>This is a landing page</div>
-    <a href="./pages/page.html">Go to an internal page</a>
-  </body>
+    <div class="internships-mobile-backdrop" data-mobile-backdrop hidden></div>
+
+    <aside class="internships-filters" id="internships-filters-panel" data-filters-panel aria-label="Фильтры вакансий">
+      <div class="internships-filters-mobile-header">
+        <h2>Фильтры</h2>
+        <button type="button" class="internships-icon-button" data-close-mobile-filters aria-label="Закрыть фильтры">&times;</button>
+      </div>
+
+      <div class="internships-filter-list">
+        
+          <div class="internships-filter" data-filter="design">
+            <div class="internships-filter-pill">
+              <button type="button" class="internships-filter-trigger" data-filter-toggle
+                aria-expanded="false" aria-controls="internships-popup-design">
+                <span class="internships-filter-label">Направление дизайна</span>
+                <span class="internships-filter-extra" data-filter-extra hidden></span>
+                <svg class="internships-chevron" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 6 6 6-6" /></svg>
+              </button>
+              <button type="button" class="internships-filter-clear" data-filter-clear aria-label="Сбросить направление дизайна" hidden>&times;</button>
+            </div>
+
+            <div id="internships-popup-design" class="internships-filter-popup" data-filter-popup hidden>
+              <label class="internships-filter-search-wrap">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7" /><path d="m15.5 15.5 5 5" /></svg>
+                <input type="text" class="internships-filter-search" data-filter-search
+                  placeholder="Какой дизайн" aria-label="Поиск: Направление дизайна" autocomplete="off">
+              </label>
+
+              <div class="internships-filter-options" data-filter-options>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Коммуникационный">
+                    <span>Коммуникационный</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Продуктовый">
+                    <span>Продуктовый</span>
+                  </label>
+                
+                <p class="internships-filter-no-match" data-no-options hidden>Ничего не найдено</p>
+              </div>
+
+              <div class="internships-filter-actions">
+                <button type="button" class="internships-filter-reset" data-filter-reset>Сбросить</button>
+                <button type="button" class="internships-filter-apply" data-filter-apply>Показать</button>
+              </div>
+            </div>
+          </div>
+        
+          <div class="internships-filter" data-filter="skills">
+            <div class="internships-filter-pill">
+              <button type="button" class="internships-filter-trigger" data-filter-toggle
+                aria-expanded="false" aria-controls="internships-popup-skills">
+                <span class="internships-filter-label">Навыки</span>
+                <span class="internships-filter-extra" data-filter-extra hidden></span>
+                <svg class="internships-chevron" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 6 6 6-6" /></svg>
+              </button>
+              <button type="button" class="internships-filter-clear" data-filter-clear aria-label="Сбросить навыки" hidden>&times;</button>
+            </div>
+
+            <div id="internships-popup-skills" class="internships-filter-popup" data-filter-popup hidden>
+              <label class="internships-filter-search-wrap">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7" /><path d="m15.5 15.5 5 5" /></svg>
+                <input type="text" class="internships-filter-search" data-filter-search
+                  placeholder="Какие навыки есть" aria-label="Поиск: Навыки" autocomplete="off">
+              </label>
+
+              <div class="internships-filter-options" data-filter-options>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Figma">
+                    <span>Figma</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Типографика">
+                    <span>Типографика</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Композиция и сетки">
+                    <span>Композиция и сетки</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Работа с цветом">
+                    <span>Работа с цветом</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Создание презентаций">
+                    <span>Создание презентаций</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="UX-исследования">
+                    <span>UX-исследования</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Проектирование пользовательских сценариев">
+                    <span>Проектирование пользовательских сценариев</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Прототипирование">
+                    <span>Прототипирование</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Юзабилити-тестирование">
+                    <span>Юзабилити-тестирование</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Дизайн-системы">
+                    <span>Дизайн-системы</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Аналитика и A/B-тесты">
+                    <span>Аналитика и A/B-тесты</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Мобильные интерфейсы">
+                    <span>Мобильные интерфейсы</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Веб-интерфейсы">
+                    <span>Веб-интерфейсы</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Айдентика и брендинг">
+                    <span>Айдентика и брендинг</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Графический дизайн">
+                    <span>Графический дизайн</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Иллюстрация">
+                    <span>Иллюстрация</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Моушн-дизайн">
+                    <span>Моушн-дизайн</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="3D-графика">
+                    <span>3D-графика</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Вёрстка">
+                    <span>Вёрстка</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Полиграфия и препресс">
+                    <span>Полиграфия и препресс</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Key Visual">
+                    <span>Key Visual</span>
+                  </label>
+                
+                <p class="internships-filter-no-match" data-no-options hidden>Ничего не найдено</p>
+              </div>
+
+              <div class="internships-filter-actions">
+                <button type="button" class="internships-filter-reset" data-filter-reset>Сбросить</button>
+                <button type="button" class="internships-filter-apply" data-filter-apply>Показать</button>
+              </div>
+            </div>
+          </div>
+        
+          <div class="internships-filter" data-filter="format">
+            <div class="internships-filter-pill">
+              <button type="button" class="internships-filter-trigger" data-filter-toggle
+                aria-expanded="false" aria-controls="internships-popup-format">
+                <span class="internships-filter-label">Формат</span>
+                <span class="internships-filter-extra" data-filter-extra hidden></span>
+                <svg class="internships-chevron" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 6 6 6-6" /></svg>
+              </button>
+              <button type="button" class="internships-filter-clear" data-filter-clear aria-label="Сбросить формат" hidden>&times;</button>
+            </div>
+
+            <div id="internships-popup-format" class="internships-filter-popup" data-filter-popup hidden>
+              <label class="internships-filter-search-wrap">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7" /><path d="m15.5 15.5 5 5" /></svg>
+                <input type="text" class="internships-filter-search" data-filter-search
+                  placeholder="Какой формат" aria-label="Поиск: Формат" autocomplete="off">
+              </label>
+
+              <div class="internships-filter-options" data-filter-options>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Удалённо">
+                    <span>Удалённо</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="В офисе">
+                    <span>В офисе</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Гибрид">
+                    <span>Гибрид</span>
+                  </label>
+                
+                <p class="internships-filter-no-match" data-no-options hidden>Ничего не найдено</p>
+              </div>
+
+              <div class="internships-filter-actions">
+                <button type="button" class="internships-filter-reset" data-filter-reset>Сбросить</button>
+                <button type="button" class="internships-filter-apply" data-filter-apply>Показать</button>
+              </div>
+            </div>
+          </div>
+        
+          <div class="internships-filter" data-filter="city">
+            <div class="internships-filter-pill">
+              <button type="button" class="internships-filter-trigger" data-filter-toggle
+                aria-expanded="false" aria-controls="internships-popup-city">
+                <span class="internships-filter-label">Город</span>
+                <span class="internships-filter-extra" data-filter-extra hidden></span>
+                <svg class="internships-chevron" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 6 6 6-6" /></svg>
+              </button>
+              <button type="button" class="internships-filter-clear" data-filter-clear aria-label="Сбросить город" hidden>&times;</button>
+            </div>
+
+            <div id="internships-popup-city" class="internships-filter-popup" data-filter-popup hidden>
+              <label class="internships-filter-search-wrap">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7" /><path d="m15.5 15.5 5 5" /></svg>
+                <input type="text" class="internships-filter-search" data-filter-search
+                  placeholder="В каком городе" aria-label="Поиск: Город" autocomplete="off">
+              </label>
+
+              <div class="internships-filter-options" data-filter-options>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Москва">
+                    <span>Москва</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Санкт-Петербург">
+                    <span>Санкт-Петербург</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Казань">
+                    <span>Казань</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Екатеринбург">
+                    <span>Екатеринбург</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Другие города">
+                    <span>Другие города</span>
+                  </label>
+                
+                <p class="internships-filter-no-match" data-no-options hidden>Ничего не найдено</p>
+              </div>
+
+              <div class="internships-filter-actions">
+                <button type="button" class="internships-filter-reset" data-filter-reset>Сбросить</button>
+                <button type="button" class="internships-filter-apply" data-filter-apply>Показать</button>
+              </div>
+            </div>
+          </div>
+        
+          <div class="internships-filter" data-filter="company">
+            <div class="internships-filter-pill">
+              <button type="button" class="internships-filter-trigger" data-filter-toggle
+                aria-expanded="false" aria-controls="internships-popup-company">
+                <span class="internships-filter-label">Компания</span>
+                <span class="internships-filter-extra" data-filter-extra hidden></span>
+                <svg class="internships-chevron" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 6 6 6-6" /></svg>
+              </button>
+              <button type="button" class="internships-filter-clear" data-filter-clear aria-label="Сбросить компания" hidden>&times;</button>
+            </div>
+
+            <div id="internships-popup-company" class="internships-filter-popup" data-filter-popup hidden>
+              <label class="internships-filter-search-wrap">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7" /><path d="m15.5 15.5 5 5" /></svg>
+                <input type="text" class="internships-filter-search" data-filter-search
+                  placeholder="Какая компания" aria-label="Поиск: Компания" autocomplete="off">
+              </label>
+
+              <div class="internships-filter-options" data-filter-options>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Авито">
+                    <span>Авито</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Яндекс">
+                    <span>Яндекс</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="VK">
+                    <span>VK</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Сбер">
+                    <span>Сбер</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Т-Банк">
+                    <span>Т-Банк</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Ozon">
+                    <span>Ozon</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Другие компании">
+                    <span>Другие компании</span>
+                  </label>
+                
+                <p class="internships-filter-no-match" data-no-options hidden>Ничего не найдено</p>
+              </div>
+
+              <div class="internships-filter-actions">
+                <button type="button" class="internships-filter-reset" data-filter-reset>Сбросить</button>
+                <button type="button" class="internships-filter-apply" data-filter-apply>Показать</button>
+              </div>
+            </div>
+          </div>
+        
+          <div class="internships-filter" data-filter="salary">
+            <div class="internships-filter-pill">
+              <button type="button" class="internships-filter-trigger" data-filter-toggle
+                aria-expanded="false" aria-controls="internships-popup-salary">
+                <span class="internships-filter-label">Зарплата</span>
+                <span class="internships-filter-extra" data-filter-extra hidden></span>
+                <svg class="internships-chevron" viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 7 6 6 6-6" /></svg>
+              </button>
+              <button type="button" class="internships-filter-clear" data-filter-clear aria-label="Сбросить зарплата" hidden>&times;</button>
+            </div>
+
+            <div id="internships-popup-salary" class="internships-filter-popup" data-filter-popup hidden>
+              <label class="internships-filter-search-wrap">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.7" /><path d="m15.5 15.5 5 5" /></svg>
+                <input type="text" class="internships-filter-search" data-filter-search
+                  placeholder="Какая зарплата" aria-label="Поиск: Зарплата" autocomplete="off">
+              </label>
+
+              <div class="internships-filter-options" data-filter-options>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Только оплачиваемые">
+                    <span>Только оплачиваемые</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Зарплата не указана">
+                    <span>Зарплата не указана</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Зарплата указана">
+                    <span>Зарплата указана</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Верхняя граница от 30 000 ₽">
+                    <span>Верхняя граница от 30 000 ₽</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Верхняя граница от 50 000 ₽">
+                    <span>Верхняя граница от 50 000 ₽</span>
+                  </label>
+                
+                  <label class="internships-filter-option" data-filter-option>
+                    <input type="checkbox" data-filter-checkbox value="Верхняя граница от 70 000 ₽">
+                    <span>Верхняя граница от 70 000 ₽</span>
+                  </label>
+                
+                <p class="internships-filter-no-match" data-no-options hidden>Ничего не найдено</p>
+              </div>
+
+              <div class="internships-filter-actions">
+                <button type="button" class="internships-filter-reset" data-filter-reset>Сбросить</button>
+                <button type="button" class="internships-filter-apply" data-filter-apply>Показать</button>
+              </div>
+            </div>
+          </div>
+        
+      </div>
+
+      <button type="button" class="internships-subscribe-button" data-save-search-open>Сохранить поиск</button>
+      <button type="button" class="internships-mobile-show-button" data-close-mobile-filters>Показать вакансии</button>
+    </aside>
+
+    <div class="internships-results" aria-live="polite" aria-atomic="false">
+      <div class="internships-results-heading">
+        <h2>Все вакансии</h2>
+        <span class="internships-results-count" data-results-count aria-live="polite"></span>
+      </div>
+
+      <div class="internships-cards" id="root" data-cards data-url="http://localhost:3000/api/v1/welcome/index.json">
+        <p data-status role="status">Загрузка стажировок…</p>
+      </div>
+
+      <div class="internships-empty" data-empty hidden>
+        <h3>Пока ничего не нашлось</h3>
+        <p>Попробуй другой запрос или убери часть фильтров.</p>
+        <button type="button" data-reset-all>Сбросить фильтры</button>
+      </div>
+    </div>
+  </section>
+
+  
+  <dialog class="internships-save-dialog" data-save-dialog aria-labelledby="internships-save-title">
+    <div class="internships-save-dialog-inner">
+      <button type="button" class="internships-save-close" data-save-dialog-close aria-label="Закрыть">&times;</button>
+      <h2 id="internships-save-title">Сохранить поиск</h2>
+      <p>Выбранные фильтры сохранятся в этом браузере. Уведомления не отправляются.</p>
+      <div class="internships-saved-summary" data-search-summary></div>
+      <button type="button" class="internships-save-confirm" data-save-confirm>Сохранить настройки</button>
+      <p class="internships-save-feedback" role="status" data-save-feedback></p>
+    </div>
+  </dialog>
+</main>
+<footer class="growy-footer"><a class="miniapp-wordmark" href="./index.html">you at</a><div class="growy-footer-bottom"><p class="growy-footer-contact">Сервис для поиска дизайн-стажировок и подготовки к отбору.</p><p class="growy-footer-copyright">© 2026 you at</p></div></footer>
+</div></div>
+</body>
 </html>

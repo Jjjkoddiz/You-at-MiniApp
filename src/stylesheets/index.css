@@ -1,11 +1,13 @@
-body.index {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-
-  & > div,
-  & > a {
-    margin: 10px 0;
-  }
-}
+/* Общие дополнения для MiniApp. Сетка каталога — в internships.css. */
+.miniapp-header { max-width: 880px; margin: 0 auto; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.miniapp-wordmark { font-family: var(--font-display); color: var(--text); font-size: 40px; line-height: 1; text-decoration: none; }
+.miniapp-header span, .miniapp-company, .miniapp-conditions { color: var(--muted); font-size: var(--type-base); }
+.miniapp-company { margin: 0 0 12px; }
+.miniapp-conditions { margin: 12px 0 0; }
+.growy-footer .miniapp-wordmark { display: inline-block; }
+.internships-card-link:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.growy-page [hidden] { display: none !important; }
+@media (max-width: 760px) { .miniapp-wordmark { font-size: 32px; } .miniapp-header span { font-size: 12px; } }
+.internships-card { position: relative; }
+.internships-card-link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+[data-editorial-description] > .growy-detail-lead { margin-top: 16px; }
