@@ -1,1843 +1,1837 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>you at — Стажировка</title>
-</head>
-<body class="internship">
-<div class="growy-page"><div class="growy-container">
-<header class="miniapp-header"><a class="miniapp-wordmark" href="./index.html">you at</a><span>Стажировки в дизайне</span></header>
-<main class="growy-detail" id="detail-root" data-url="http://localhost:3000/api/v1/welcome/index.json">
-  <div class="growy-detail-top">
-    <a href="./index.html" class="growy-detail-back" aria-label="Вернуться к стажировкам"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 5-7 7 7 7M7 12h13"/></svg></a>
-    <div class="growy-detail-body">
-      <p data-detail-status role="status">Загрузка стажировки…</p>
-      <div data-detail-content hidden>
-        <p class="miniapp-company" data-detail-company></p>
-        <div class="growy-detail-heading"><h1 data-detail-title></h1></div>
-        <p class="growy-detail-meta" data-detail-meta></p>
-        <p class="miniapp-conditions" data-detail-conditions></p>
-        <div class="growy-detail-actions">
-          <a data-apply class="growy-detail-btn growy-detail-btn--dark" target="_blank" rel="noopener noreferrer" hidden>Откликнуться</a>
-          <a data-insights-link href="#growy-insights" class="growy-detail-btn growy-detail-btn--lime" hidden>Получить инсайт от you at</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YOU AT — Стажировка</title>
+  </head>
+  <body class="internship">
+    <div class="youat-page">
+      <div class="youat-container">
+        <div class="mini-header">
+          <a
+            class="mini-brand"
+            href="./index.html"
+            aria-label="YOU AT — к каталогу"
+          >
+            <img src="./images/youat-logo-header.webp" alt="YOU AT" />
+          </a>
         </div>
-        <p class="growy-detail-lead" data-detail-description></p>
-        <div data-editorial-description></div>
+        <main
+          class="youat-detail"
+          id="detail-root"
+          data-url="http://localhost:3000/api/v1/welcome/index.json"
+        >
+          <div class="youat-detail-top">
+            <a
+              href="./index.html"
+              class="youat-detail-back"
+              aria-label="Вернуться к стажировкам"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m14 5-7 7 7 7M7 12h13" />
+              </svg>
+            </a>
+            <div class="youat-detail-body">
+              <p data-detail-status role="status">Загрузка стажировки…</p>
+              <div data-detail-content hidden>
+                <div class="youat-detail-heading">
+                  <h1 data-detail-title></h1>
+                </div>
+                <p class="youat-detail-meta" data-detail-meta></p>
+                <div class="youat-detail-actions">
+                  <a
+                    data-apply
+                    class="youat-detail-btn youat-detail-btn--dark"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    hidden
+                    >Откликнуться</a
+                  >
+                  <a
+                    data-insights-link
+                    href="#youat-insights"
+                    class="youat-detail-btn youat-detail-btn--lime"
+                    hidden
+                    >Получить инсайт от YOU AT</a
+                  >
+                </div>
+                <p class="youat-detail-lead" data-detail-description></p>
+                <div data-editorial-description></div>
+              </div>
+            </div>
+          </div>
+          <div data-insights></div>
+        </main>
+        <template id="avito-description">
+          <p class="youat-detail-lead">
+            Avito Design Bootcamp — это программа, на которой вы будете решать
+            реальные бизнес-задачи вместе с профессиональной командой. За год у
+            вас будет возможность вырасти из стажёра до мидла, набравшись
+            практического опыта и прокачав свои навыки. В программе участвуют
+            несколько продуктовых команд, которые развивают ключевые направления
+            Авито: от недвижимости и авто до работы и услуг. Вы сможете проявить
+            себя в проектах, которые ежедневно влияют на жизнь миллионов людей.
+          </p>
+
+          <div
+            class="youat-detail-accordions"
+            aria-label="Информация о стажировке"
+          >
+            <details class="youat-detail-accordion">
+              <summary>
+                Какие задачи вас ждут
+                <span class="youat-detail-chevron" aria-hidden="true"></span>
+              </summary>
+
+              <div class="youat-detail-accordion-content">
+                <ul>
+                  <li>
+                    работать над реальными потребностями пользователей — от
+                    покупки машины и поиска жилья до поиска работы или
+                    путешествий;
+                  </li>
+
+                  <li>
+                    участвовать в полных продуктовых циклах: от исследования и
+                    прототипирования до запуска и анализа результата;
+                  </li>
+
+                  <li>
+                    решать живые задачи — работать не с учебными макетами, а с
+                    настоящими проектами, которые улучшают опыт более 60 млн
+                    пользователей;
+                  </li>
+
+                  <li>
+                    собирать обратную связь от пользователей и команды,
+                    совершенствовать решения;
+                  </li>
+
+                  <li>
+                    улучшать и развивать существующие продукты: оптимизировать
+                    UX, совершенствовать функционал и добавлять новый;
+                  </li>
+
+                  <li>
+                    создавать логичные, удобные и визуально привлекательные
+                    интерфейсы;
+                  </li>
+
+                  <li>
+                    взаимодействовать с разработкой на всех этапах работы над
+                    продуктом.
+                  </li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="youat-detail-accordion">
+              <summary>
+                Мы ждём, что вы
+                <span class="youat-detail-chevron" aria-hidden="true"></span>
+              </summary>
+
+              <div class="youat-detail-accordion-content">
+                <ul>
+                  <li>
+                    готовы работать 40 часов в неделю в удалённом или гибридном
+                    формате;
+                  </li>
+
+                  <li>
+                    учитесь на 2−4-м курсе бакалавриата, 4−6-м курсе
+                    специалитета или уже есть диплом по технической,
+                    математической или IT-специальности;
+                  </li>
+
+                  <li>
+                    умеете работать с дизайн-системой: соблюдать её или
+                    развивать;
+                  </li>
+
+                  <li>умеете строить удобные пользовательские сценарии;</li>
+
+                  <li>
+                    понимаете основы UX и визуального дизайна: иерархию,
+                    контраст, сетку, типографику;
+                  </li>
+
+                  <li>
+                    понимаете основы вёрстки и знаете, как подавать информацию
+                    ясно и структурированно;
+                  </li>
+
+                  <li>
+                    имеете минимальный опыт работы в команде (желательно в
+                    продуктовой);
+                  </li>
+
+                  <li>
+                    можете показать портфолио с кейсами, где понятно описаны
+                    задачи и принятые решения;
+                  </li>
+
+                  <li>внимательны к деталям.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="youat-detail-accordion">
+              <summary>
+                Работа у нас — это:
+                <span class="youat-detail-chevron" aria-hidden="true"></span>
+              </summary>
+
+              <div class="youat-detail-accordion-content">
+                <ul>
+                  <li>официальное оплачиваемое трудоустройство;</li>
+
+                  <li>период буткемпа — до 12 месяцев;</li>
+
+                  <li>
+                    классная адаптация, профессиональные наставники и погружение
+                    в задачи с первого дня;
+                  </li>
+
+                  <li>
+                    обучающие встречи: воркшопы, лекции и обмен опытом внутри
+                    дизайн-комьюнити Авито;
+                  </li>
+
+                  <li>
+                    техника для продуктивной работы и компенсация питания;
+                  </li>
+
+                  <li>
+                    доступ к корпоративным онлайн-библиотекам «МИФ» и «Альпина»;
+                  </li>
+
+                  <li>
+                    забота о здоровье: в офисе принимают терапевт и массажист,
+                    есть два тренажёрных зала с душевыми, функциональные
+                    тренировки с тренером;
+                  </li>
+
+                  <li>
+                    замечательный офис в двух минутах от метро «Белорусская»:
+                    панорамный вид на центр города, места для уединённой работы
+                    и зоны отдыха.
+                  </li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </template>
+        <template id="avito-insights">
+          <section
+            class="youat-detail-insights"
+            id="youat-insights"
+            aria-labelledby="youat-insights-title"
+          >
+            <div class="youat-detail-insights-inner">
+              <h2 class="youat-detail-insights-title" id="youat-insights-title">
+                Инсайты <span>от YOU AT</span>
+              </h2>
+
+              <!-- ПЕРЕКЛЮЧЕНИЕ ВКЛАДОК -->
+
+              <div
+                class="youat-detail-tabs"
+                role="tablist"
+                aria-label="Разделы инсайтов"
+              >
+                <button
+                  id="youat-tab-stages"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab is-active"
+                  data-internship-detail-target="tab"
+                  data-tab="stages"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-stages"
+                  aria-selected="true"
+                  tabindex="0"
+                >
+                  Этапы отбора
+                </button>
+
+                <button
+                  id="youat-tab-qualities"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab"
+                  data-internship-detail-target="tab"
+                  data-tab="qualities"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-qualities"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Что проверяют
+                </button>
+
+                <button
+                  id="youat-tab-questions"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab"
+                  data-internship-detail-target="tab"
+                  data-tab="questions"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-questions"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Вопросы на интервью
+                </button>
+
+                <button
+                  id="youat-tab-experience"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab"
+                  data-internship-detail-target="tab"
+                  data-tab="experience"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-experience"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Опыт кандидатов
+                </button>
+              </div>
+
+              <!-- 01. ЭТАПЫ ОТБОРА -->
+
+              <div
+                id="youat-panel-stages"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="stages"
+                role="tabpanel"
+                aria-labelledby="youat-tab-stages"
+              >
+                <div class="youat-detail-stage-track">
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Портфолио"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="portfolio" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> Портфолио </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Ваше портфолио посмотрят
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Примеры работ стоит отправить вместе с резюме. Это
+                            поможет нам оценить ваши навыки.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе HR-собес"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="hr" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> HR-собес </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Небольшой собес с HR
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Рекрутер пообщается с вами об опыте работы,
+                            ожиданиях и ответит на любые вопросы.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Тестовое"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="test" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> Тестовое </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Выполнение тестового задания
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Дедлайн вы определите сами и сможете задать нам
+                            вопросы в Телеграме.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Собес с командой"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="team" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name">
+                          Собес с командой
+                        </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Встреча с командой
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Вы познакомитесь с продактом, исследователем и
+                            редактором, с которыми предстоит работать.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Оффер"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="offer" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> Оффер </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Предложение о работе
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Если тестовое будет замечательным и мы понравимся
+                            друг другу на встречах, вы получите оффер.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 02. ЧТО ПРОВЕРЯЮТ -->
+
+              <div
+                id="youat-panel-qualities"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="qualities"
+                role="tabpanel"
+                aria-labelledby="youat-tab-qualities"
+                hidden
+              >
+                <div class="youat-detail-qualities">
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="logic" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>UX-логика</h3>
+                  </div>
+
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="product" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>Продуктовое мышление</h3>
+                  </div>
+
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="system" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>Работа с дизайн-системой</h3>
+                  </div>
+
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="arguments" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>Аргументация решений</h3>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 03. ВОПРОСЫ НА ИНТЕРВЬЮ -->
+
+              <div
+                id="youat-panel-questions"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="questions"
+                role="tabpanel"
+                aria-labelledby="youat-tab-questions"
+                hidden
+              >
+                <div class="youat-detail-section-intro">
+                  <h3>Вопросы, к которым стоит подготовиться</h3>
+
+                  <p>
+                    На интервью чаще проверяют ход мысли: как кандидат понимает
+                    задачу, аргументирует решения и связывает дизайн с
+                    продуктовой целью.
+                  </p>
+                </div>
+
+                <div class="youat-detail-quiz-layout">
+                  <!-- СПИСОК ТЕМ -->
+
+                  <div
+                    class="youat-detail-topics"
+                    data-internship-detail-target="topics"
+                    role="group"
+                    aria-label="Темы вопросов"
+                  ></div>
+
+                  <!-- КАРТОЧКА ВОПРОСА -->
+
+                  <div class="youat-detail-quiz-right">
+                    <div class="youat-detail-quiz-controls">
+                      <button
+                        class="youat-detail-quiz-arrow"
+                        type="button"
+                        data-action="click->internship-detail#previousQuestion"
+                        aria-label="Предыдущий вопрос"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="24"
+                          height="24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          aria-hidden="true"
+                        >
+                          <path d="m14 5-7 7 7 7M7 12h13" />
+                        </svg>
+                      </button>
+
+                      <div class="youat-detail-quiz-stack">
+                        <button
+                          type="button"
+                          class="youat-detail-question-card"
+                          data-internship-detail-target="questionCard"
+                          data-action="click->internship-detail#flipQuestion"
+                          aria-label="Перевернуть карточку вопроса"
+                          aria-pressed="false"
+                        >
+                          <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                          <span
+                            class="youat-detail-question-face youat-detail-question-front"
+                          >
+                            <span
+                              class="youat-detail-question-category"
+                              data-internship-detail-target="questionCategory"
+                            ></span>
+
+                            <span
+                              class="youat-detail-question-main"
+                              data-internship-detail-target="questionTitle"
+                            ></span>
+
+                            <span class="youat-detail-question-hint">
+                              Нажми, чтобы увидеть разбор
+                            </span>
+
+                            <span
+                              class="youat-detail-question-position"
+                              data-internship-detail-target="questionPosition"
+                            ></span>
+                          </span>
+
+                          <!-- ОБРАТНАЯ СТОРОНА -->
+
+                          <span
+                            class="youat-detail-question-face youat-detail-question-back"
+                            aria-hidden="true"
+                          >
+                            <span
+                              class="youat-detail-question-category"
+                              data-internship-detail-target="questionBackCategory"
+                            ></span>
+
+                            <span class="youat-detail-question-back-copy">
+                              <strong
+                                data-internship-detail-target="questionCriteriaLabel"
+                              ></strong>
+
+                              <span
+                                data-internship-detail-target="questionCriteria"
+                              ></span>
+
+                              <strong>Чек-лист</strong>
+
+                              <span
+                                data-internship-detail-target="questionChecklist"
+                              ></span>
+                            </span>
+
+                            <span
+                              class="youat-detail-question-position"
+                              data-internship-detail-target="questionBackPosition"
+                            ></span>
+                          </span>
+                        </button>
+                      </div>
+
+                      <button
+                        class="youat-detail-quiz-arrow"
+                        type="button"
+                        data-action="click->internship-detail#nextQuestion"
+                        aria-label="Следующий вопрос"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="24"
+                          height="24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          aria-hidden="true"
+                        >
+                          <path d="m10 5 7 7-7 7M17 12H4" />
+                        </svg>
+                      </button>
+                    </div>
+
+                    <!-- ПАГИНАЦИЯ -->
+
+                    <div
+                      class="youat-detail-quiz-dots"
+                      data-internship-detail-target="dots"
+                      aria-label="Номер вопроса"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 04. ОПЫТ КАНДИДАТОВ -->
+
+              <div
+                id="youat-panel-experience"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="experience"
+                role="tabpanel"
+                aria-labelledby="youat-tab-experience"
+                hidden
+              >
+                <div class="youat-detail-section-intro">
+                  <h3>Задали вопросы Алине Юсуповой</h3>
+
+                  <p>
+                    Алина прошла отбор на стажировку 6 месяцев назад и готова
+                    поделиться опытом первых этапов
+                  </p>
+                </div>
+
+                <div class="youat-detail-experience-accordions">
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Сколько времени на тестовое и что в нём проверяют?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        На тестовое дали примерно шесть дней. По ощущениям,
+                        проверяли не только то, насколько аккуратно ты рисуешь,
+                        но и весь ход мысли: как понимаешь задачу, выбираешь
+                        аудиторию, формулируешь гипотезы и объясняешь свои
+                        решения.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Что было у тебя в тестовом?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Нужно было переработать первый экран раздела «Работа» в
+                        приложении Авито и подумать, как с его помощью увеличить
+                        возвращаемость пользователей. Я сфокусировалась на тех,
+                        кто уже искал работу и возвращается продолжить поиск:
+                        добавила быстрый возврат к предыдущему запросу,
+                        рекомендации, отклики и сохранённые поиски.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Что оказалось важнее всего в тестовом?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Не количество экранов и не идеальная графика, а логика.
+                        Важно было объяснить, какую проблему решает каждый блок
+                        и почему он оказался на первом экране. Ещё помогло
+                        показать, что я проверила прототип на пользователях и
+                        увидела, где мои решения считываются не так, как я
+                        ожидала.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Кто проводит интервью: HR, дизайнер или лид команды?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Сначала у меня было отдельное интервью с HR. После него
+                        — встреча с командой, где уже подробнее обсуждали
+                        портфолио, тестовое и то, как я рассуждаю над
+                        продуктовыми задачами. На встрече были дизайнеры и
+                        представители команды, в которую искали стажёра.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Какие вопросы задавали на интервью с командой?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Просили рассказать о проектах из портфолио, своей роли и
+                        о том, как я принимала решения. Много обсуждали
+                        тестовое: почему выбрала такой сценарий, как проверяла
+                        гипотезы и по каким метрикам оценивала бы результат. Ещё
+                        давали небольшие продуктовые ситуации и просили
+                        рассуждать вслух.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Что было неожиданно?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Некоторые вопросы звучали немного странно — например,
+                        куда я добавила бы рекламный блок или как отнеслась бы к
+                        идее «рулетки вакансий». Сначала хочется сразу придумать
+                        интерфейс, но на самом деле от тебя ждут уточняющих
+                        вопросов: зачем это нужно, для кого и какую проблему
+                        должно решить.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Совет соискателю
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Не пытайтесь сразу выдать красивое готовое решение.
+                        Лучше задавайте вопросы и проговаривайте, как вы
+                        рассуждаете. Если чего-то не знаете, нормально сказать
+                        об этом и предложить, как бы вы это выяснили. На
+                        интервью намного важнее логика и адекватность, чем
+                        попытка угадать «правильный» ответ.
+                      </p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+            </div>
+          </section>
+        </template>
+        <template id="yandex-description">
+          <p class="youat-detail-lead">
+            Яндекс Поиск помогает людям находить информацию, ориентироваться в
+            сложных темах и решать повседневные задачи. Команда развивает
+            поисковые интерфейсы и новые способы взаимодействия с искусственным
+            интеллектом. На стажировке дизайнер участвует в проектировании
+            пользовательских сценариев, создании прототипов и развитии
+            дизайн-системы. Предстоит работать с компонентами в Figma, проверять
+            решения, обсуждать гипотезы с командой и делать сложные технологии
+            понятными пользователям.
+          </p>
+
+          <div
+            class="youat-detail-accordions"
+            aria-label="Информация о стажировке"
+          >
+            <details class="youat-detail-accordion">
+              <summary>
+                Какие задачи вас ждут
+                <span class="youat-detail-chevron" aria-hidden="true"></span>
+              </summary>
+
+              <div class="youat-detail-accordion-content">
+                <ul>
+                  <li>
+                    проектировать новые возможности Яндекс Поиска и улучшать
+                    существующие пользовательские сценарии;
+                  </li>
+
+                  <li>
+                    продумывать интерфейсы взаимодействия с искусственным
+                    интеллектом и различные состояния системы;
+                  </li>
+
+                  <li>
+                    изучать, как люди ищут информацию, и находить проблемы в
+                    пользовательском опыте;
+                  </li>
+
+                  <li>
+                    создавать прототипы и предлагать решения для проверки
+                    продуктовых гипотез;
+                  </li>
+
+                  <li>
+                    работать с компонентами в Figma, описывать их поведение и
+                    развивать дизайн-систему;
+                  </li>
+
+                  <li>
+                    учитывать обратную связь и совершенствовать интерфейсы после
+                    обсуждения с командой;
+                  </li>
+
+                  <li>
+                    взаимодействовать с дизайнерами, менеджерами продукта и
+                    разработчиками.
+                  </li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="youat-detail-accordion">
+              <summary>
+                Мы ждём, что вы
+                <span class="youat-detail-chevron" aria-hidden="true"></span>
+              </summary>
+
+              <div class="youat-detail-accordion-content">
+                <ul>
+                  <li>
+                    интересуетесь продуктовым дизайном, цифровыми сервисами и
+                    пользовательским опытом;
+                  </li>
+
+                  <li>
+                    уверенно работаете в Figma, умеете создавать интерфейсы и
+                    компоненты;
+                  </li>
+
+                  <li>
+                    понимаете принципы UX, композиции, типографики и визуальной
+                    иерархии;
+                  </li>
+
+                  <li>
+                    умеете продумывать пользовательские сценарии и собирать
+                    интерактивные прототипы;
+                  </li>
+
+                  <li>
+                    готовы исследовать задачу, задавать вопросы и
+                    аргументировать дизайн-решения;
+                  </li>
+
+                  <li>
+                    внимательны к деталям и учитываете разные состояния
+                    интерфейса;
+                  </li>
+
+                  <li>
+                    интересуетесь технологиями ИИ и хотите разбираться в новых
+                    инструментах;
+                  </li>
+
+                  <li>готовы принимать обратную связь и учиться у коллег;</li>
+
+                  <li>
+                    можете показать проекты, где понятны ваша роль, ход работы и
+                    результат.
+                  </li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="youat-detail-accordion">
+              <summary>
+                Работа у нас — это:
+                <span class="youat-detail-chevron" aria-hidden="true"></span>
+              </summary>
+
+              <div class="youat-detail-accordion-content">
+                <ul>
+                  <li>
+                    работа в продуктовой команде Яндекс Поиска в московском
+                    офисе;
+                  </li>
+
+                  <li>
+                    участие в развитии реальных интерфейсов и пользовательских
+                    сценариев;
+                  </li>
+
+                  <li>
+                    совместная работа с дизайнерами, разработчиками и
+                    менеджерами продукта;
+                  </li>
+
+                  <li>
+                    обратная связь от опытных коллег и поддержка в освоении
+                    задач;
+                  </li>
+
+                  <li>
+                    возможность развивать навыки продуктового мышления,
+                    исследований и прототипирования;
+                  </li>
+
+                  <li>
+                    практика работы с дизайн-системой и большим цифровым
+                    сервисом;
+                  </li>
+
+                  <li>
+                    знакомство с процессами проектирования, обсуждения и
+                    проверки решений;
+                  </li>
+
+                  <li>
+                    возможность увидеть, как дизайн влияет на опыт пользователей
+                    Поиска.
+                  </li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </template>
+        <template id="yandex-insights">
+          <section
+            class="youat-detail-insights"
+            id="youat-insights"
+            aria-labelledby="youat-insights-title"
+          >
+            <div class="youat-detail-insights-inner">
+              <h2 class="youat-detail-insights-title" id="youat-insights-title">
+                Инсайты <span>от YOU AT</span>
+              </h2>
+
+              <!-- ПЕРЕКЛЮЧЕНИЕ ВКЛАДОК -->
+
+              <div
+                class="youat-detail-tabs"
+                role="tablist"
+                aria-label="Разделы инсайтов"
+              >
+                <button
+                  id="youat-tab-stages"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab is-active"
+                  data-internship-detail-target="tab"
+                  data-tab="stages"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-stages"
+                  aria-selected="true"
+                  tabindex="0"
+                >
+                  Этапы отбора
+                </button>
+
+                <button
+                  id="youat-tab-qualities"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab"
+                  data-internship-detail-target="tab"
+                  data-tab="qualities"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-qualities"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Что проверяют
+                </button>
+
+                <button
+                  id="youat-tab-questions"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab"
+                  data-internship-detail-target="tab"
+                  data-tab="questions"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-questions"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Вопросы на интервью
+                </button>
+
+                <button
+                  id="youat-tab-experience"
+                  type="button"
+                  role="tab"
+                  class="youat-detail-tab"
+                  data-internship-detail-target="tab"
+                  data-tab="experience"
+                  data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
+                  aria-controls="youat-panel-experience"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Опыт кандидатов
+                </button>
+              </div>
+
+              <!-- 01. ЭТАПЫ ОТБОРА -->
+
+              <div
+                id="youat-panel-stages"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="stages"
+                role="tabpanel"
+                aria-labelledby="youat-tab-stages"
+              >
+                <div class="youat-detail-stage-track">
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Портфолио"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="portfolio" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> Портфолио </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Знакомство с портфолио
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            В проектах важно показать задачу, свою роль,
+                            принятые решения и полученный результат.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе HR-собес"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="hr" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> HR-собес </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Первое знакомство
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Обсуждение мотивации, опыта, ожиданий от стажировки
+                            и интереса к продуктам Яндекса.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Тестовое"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="test" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> Тестовое </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Практическая задача
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Возможный этап: спроектировать сценарий поиска или
+                            прототип интерфейса и объяснить логику решений.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Собес с командой"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="team" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name">
+                          Собес с командой
+                        </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Встреча с дизайнерами
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            Обсуждение портфолио, процессов работы,
+                            пользовательских задач и подхода к проектированию.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="youat-detail-stage"
+                    data-action="click->internship-detail#flipStage"
+                    aria-label="Подробнее об этапе Оффер"
+                    aria-pressed="false"
+                  >
+                    <span class="youat-detail-stage-inner">
+                      <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-front">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-art">
+                          <img data-art="offer" alt="" loading="lazy" />
+                        </span>
+
+                        <span class="youat-detail-stage-name"> Оффер </span>
+                      </span>
+
+                      <!-- ОБРАТНАЯ СТОРОНА -->
+
+                      <span class="youat-detail-stage-back">
+                        <span
+                          class="youat-detail-stage-toggle"
+                          aria-hidden="true"
+                        ></span>
+
+                        <span class="youat-detail-stage-back-copy">
+                          <span class="youat-detail-stage-back-title">
+                            Предложение о работе
+                          </span>
+
+                          <span class="youat-detail-stage-back-text">
+                            После прохождения отбора команда обсуждает
+                            результаты и возможное предложение о стажировке.
+                          </span>
+                        </span>
+                      </span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- 02. ЧТО ПРОВЕРЯЮТ -->
+
+              <div
+                id="youat-panel-qualities"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="qualities"
+                role="tabpanel"
+                aria-labelledby="youat-tab-qualities"
+                hidden
+              >
+                <div class="youat-detail-qualities">
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="logic" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>UX-логика</h3>
+                  </div>
+
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="product" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>Продуктовое мышление</h3>
+                  </div>
+
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="system" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>Работа с дизайн-системой</h3>
+                  </div>
+
+                  <div class="youat-detail-quality">
+                    <div class="youat-detail-quality-art">
+                      <img data-art="arguments" alt="" loading="lazy" />
+                    </div>
+
+                    <h3>Аргументация решений</h3>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 03. ВОПРОСЫ НА ИНТЕРВЬЮ -->
+
+              <div
+                id="youat-panel-questions"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="questions"
+                role="tabpanel"
+                aria-labelledby="youat-tab-questions"
+                hidden
+              >
+                <div class="youat-detail-section-intro">
+                  <h3>Вопросы, к которым стоит подготовиться</h3>
+
+                  <p>
+                    На интервью чаще проверяют ход мысли: как кандидат понимает
+                    задачу, аргументирует решения и связывает дизайн с
+                    продуктовой целью.
+                  </p>
+                </div>
+
+                <div class="youat-detail-quiz-layout">
+                  <!-- СПИСОК ТЕМ -->
+
+                  <div
+                    class="youat-detail-topics"
+                    data-internship-detail-target="topics"
+                    role="group"
+                    aria-label="Темы вопросов"
+                  ></div>
+
+                  <!-- КАРТОЧКА ВОПРОСА -->
+
+                  <div class="youat-detail-quiz-right">
+                    <div class="youat-detail-quiz-controls">
+                      <button
+                        class="youat-detail-quiz-arrow"
+                        type="button"
+                        data-action="click->internship-detail#previousQuestion"
+                        aria-label="Предыдущий вопрос"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="24"
+                          height="24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          aria-hidden="true"
+                        >
+                          <path d="m14 5-7 7 7 7M7 12h13" />
+                        </svg>
+                      </button>
+
+                      <div class="youat-detail-quiz-stack">
+                        <button
+                          type="button"
+                          class="youat-detail-question-card"
+                          data-internship-detail-target="questionCard"
+                          data-action="click->internship-detail#flipQuestion"
+                          aria-label="Перевернуть карточку вопроса"
+                          aria-pressed="false"
+                        >
+                          <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                          <span
+                            class="youat-detail-question-face youat-detail-question-front"
+                          >
+                            <span
+                              class="youat-detail-question-category"
+                              data-internship-detail-target="questionCategory"
+                            ></span>
+
+                            <span
+                              class="youat-detail-question-main"
+                              data-internship-detail-target="questionTitle"
+                            ></span>
+
+                            <span class="youat-detail-question-hint">
+                              Нажми, чтобы увидеть разбор
+                            </span>
+
+                            <span
+                              class="youat-detail-question-position"
+                              data-internship-detail-target="questionPosition"
+                            ></span>
+                          </span>
+
+                          <!-- ОБРАТНАЯ СТОРОНА -->
+
+                          <span
+                            class="youat-detail-question-face youat-detail-question-back"
+                            aria-hidden="true"
+                          >
+                            <span
+                              class="youat-detail-question-category"
+                              data-internship-detail-target="questionBackCategory"
+                            ></span>
+
+                            <span class="youat-detail-question-back-copy">
+                              <strong
+                                data-internship-detail-target="questionCriteriaLabel"
+                              ></strong>
+
+                              <span
+                                data-internship-detail-target="questionCriteria"
+                              ></span>
+
+                              <strong>Чек-лист</strong>
+
+                              <span
+                                data-internship-detail-target="questionChecklist"
+                              ></span>
+                            </span>
+
+                            <span
+                              class="youat-detail-question-position"
+                              data-internship-detail-target="questionBackPosition"
+                            ></span>
+                          </span>
+                        </button>
+                      </div>
+
+                      <button
+                        class="youat-detail-quiz-arrow"
+                        type="button"
+                        data-action="click->internship-detail#nextQuestion"
+                        aria-label="Следующий вопрос"
+                      >
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="24"
+                          height="24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.8"
+                          aria-hidden="true"
+                        >
+                          <path d="m10 5 7 7-7 7M17 12H4" />
+                        </svg>
+                      </button>
+                    </div>
+
+                    <!-- ПАГИНАЦИЯ -->
+
+                    <div
+                      class="youat-detail-quiz-dots"
+                      data-internship-detail-target="dots"
+                      aria-label="Номер вопроса"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 04. ОПЫТ КАНДИДАТОВ -->
+
+              <div
+                id="youat-panel-experience"
+                class="youat-detail-panel"
+                data-internship-detail-target="panel"
+                data-panel="experience"
+                role="tabpanel"
+                aria-labelledby="youat-tab-experience"
+                hidden
+              >
+                <div class="youat-detail-section-intro">
+                  <h3>Задали вопросы Марии Соколовой</h3>
+
+                  <p>
+                    Мария делится опытом подготовки к отбору: от работы над
+                    портфолио до встречи с продуктовой командой
+                  </p>
+                </div>
+
+                <div class="youat-detail-experience-accordions">
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Сколько времени заняла подготовка к отбору?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Я начала с портфолио: выбрала несколько проектов, в
+                        которых могла подробно объяснить задачу, свой вклад и
+                        результат. Потом повторила основы продуктового дизайна и
+                        потренировалась рассказывать о решениях. Особенно
+                        помогло подготовить примеры ситуаций, в которых пришлось
+                        менять первоначальную идею.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Что было в практическом задании?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Я разбирала сценарий поиска информации: как пользователь
+                        формулирует запрос, какие результаты ожидает увидеть и
+                        что делает, если ответ оказался недостаточно полезным.
+                        Подготовила несколько состояний интерфейса, продумала
+                        ошибки и показала, как можно проверить решение на
+                        пользователях.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Что оказалось важнее всего в задании?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Логика пользовательского сценария. Нужно было не просто
+                        сделать аккуратный экран, а объяснить, какую проблему
+                        решает каждый элемент. Я старалась показывать связь
+                        между потребностями человека, возможностями продукта и
+                        ограничениями реализации.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Кто проводит интервью: HR, дизайнер или лид команды?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Сначала было знакомство с рекрутером: обсуждали опыт и
+                        мотивацию. Затем разговор с дизайнерами, где мы
+                        подробнее разбирали портфолио и подход к продуктовым
+                        задачам.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Какие вопросы задавали на интервью с командой?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Говорили о проектах, гипотезах и проверке решений.
+                        Например, как улучшить сценарий поиска, что делать с
+                        неоднозначным запросом или как помочь человеку оценить
+                        ответ ИИ. Важно было не угадывать ответ, а рассуждать и
+                        задавать уточняющие вопросы.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Что было неожиданно?
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Я поняла, что даже привычный интерфейс поиска состоит из
+                        множества сценариев: уточнение запроса, выбор
+                        результата, ошибки, доверие к информации. Сложнее всего
+                        оказалось выбрать главное и не пытаться решить всё
+                        одновременно.
+                      </p>
+                    </div>
+                  </details>
+
+                  <details
+                    class="youat-detail-accordion youat-detail-accordion--experience"
+                  >
+                    <summary>
+                      Совет соискателю
+
+                      <span
+                        class="youat-detail-chevron"
+                        aria-hidden="true"
+                      ></span>
+                    </summary>
+
+                    <div class="youat-detail-accordion-content">
+                      <p>
+                        Подготовьте несколько проектов, о которых можете
+                        уверенно рассказать. Покажите, как исследовали проблему,
+                        выбирали решение и проверяли результат. Если вопрос
+                        связан с ИИ, подумайте об ошибках и доверии
+                        пользователя. Не бойтесь уточнять условия задачи.
+                      </p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+            </div>
+          </section>
+        </template>
+        <footer class="youat-footer">
+          <a class="youat-logo youat-logo-footer" href="./index.html"
+            ><img src="./images/youat-logo-footer.webp" alt="YOU AT"
+          /></a>
+          <div class="youat-footer-bottom">
+            <p class="youat-footer-contact">
+              Если есть вопросы, идеи или вы хотите принять участие
+              <span class="mini-footer-line"
+                >в раннем доступе — напишите нам
+                <a href="mailto:YOUAT@mail.ru">YOUAT@mail.ru</a></span
+              >
+            </p>
+            <p class="youat-footer-copyright">© 2026 YOU AT</p>
+          </div>
+        </footer>
       </div>
     </div>
-  </div>
-  <div data-insights></div>
-</main>
-<template id="avito-description">
-<p class="growy-detail-lead">Avito Design Bootcamp — это программа, на которой вы будете решать реальные бизнес-задачи вместе с профессиональной командой. За год у вас будет возможность вырасти из стажёра до мидла, набравшись практического опыта и прокачав свои навыки. В программе участвуют несколько продуктовых команд, которые развивают ключевые направления Авито: от недвижимости и авто до работы и услуг. Вы сможете проявить себя в проектах, которые ежедневно влияют на жизнь миллионов людей.</p>      
-
-        <div class="growy-detail-accordions"
-             aria-label="Информация о стажировке">
-
-          
-
-            <details class="growy-detail-accordion">
-
-              <summary>
-                Какие задачи вас ждут
-                <span class="growy-detail-chevron"
-                      aria-hidden="true"></span>
-              </summary>
-
-              <div class="growy-detail-accordion-content">
-                <ul>
-                  
-                    <li>работать над реальными потребностями пользователей — от покупки машины и поиска жилья до поиска работы или путешествий;</li>
-                  
-                    <li>участвовать в полных продуктовых циклах: от исследования и прототипирования до запуска и анализа результата;</li>
-                  
-                    <li>решать живые задачи — работать не с учебными макетами, а с настоящими проектами, которые улучшают опыт более 60 млн пользователей;</li>
-                  
-                    <li>собирать обратную связь от пользователей и команды, совершенствовать решения;</li>
-                  
-                    <li>улучшать и развивать существующие продукты: оптимизировать UX, совершенствовать функционал и добавлять новый;</li>
-                  
-                    <li>создавать логичные, удобные и визуально привлекательные интерфейсы;</li>
-                  
-                    <li>взаимодействовать с разработкой на всех этапах работы над продуктом.</li>
-                  
-                </ul>
-              </div>
-
-            </details>
-
-          
-
-            <details class="growy-detail-accordion">
-
-              <summary>
-                Мы ждём, что вы
-                <span class="growy-detail-chevron"
-                      aria-hidden="true"></span>
-              </summary>
-
-              <div class="growy-detail-accordion-content">
-                <ul>
-                  
-                    <li>готовы работать 40 часов в неделю в удалённом или гибридном формате;</li>
-                  
-                    <li>учитесь на 2−4-м курсе бакалавриата, 4−6-м курсе специалитета или уже есть диплом по технической, математической или IT-специальности;</li>
-                  
-                    <li>умеете работать с дизайн-системой: соблюдать её или развивать;</li>
-                  
-                    <li>умеете строить удобные пользовательские сценарии;</li>
-                  
-                    <li>понимаете основы UX и визуального дизайна: иерархию, контраст, сетку, типографику;</li>
-                  
-                    <li>понимаете основы вёрстки и знаете, как подавать информацию ясно и структурированно;</li>
-                  
-                    <li>имеете минимальный опыт работы в команде (желательно в продуктовой);</li>
-                  
-                    <li>можете показать портфолио с кейсами, где понятно описаны задачи и принятые решения;</li>
-                  
-                    <li>внимательны к деталям.</li>
-                  
-                </ul>
-              </div>
-
-            </details>
-
-          
-
-            <details class="growy-detail-accordion">
-
-              <summary>
-                Работа у нас — это:
-                <span class="growy-detail-chevron"
-                      aria-hidden="true"></span>
-              </summary>
-
-              <div class="growy-detail-accordion-content">
-                <ul>
-                  
-                    <li>официальное оплачиваемое трудоустройство;</li>
-                  
-                    <li>период буткемпа — до 12 месяцев;</li>
-                  
-                    <li>классная адаптация, профессиональные наставники и погружение в задачи с первого дня;</li>
-                  
-                    <li>обучающие встречи: воркшопы, лекции и обмен опытом внутри дизайн-комьюнити Авито;</li>
-                  
-                    <li>техника для продуктивной работы и компенсация питания;</li>
-                  
-                    <li>доступ к корпоративным онлайн-библиотекам «МИФ» и «Альпина»;</li>
-                  
-                    <li>забота о здоровье: в офисе принимают терапевт и массажист, есть два тренажёрных зала с душевыми, функциональные тренировки с тренером;</li>
-                  
-                    <li>замечательный офис в двух минутах от метро «Белорусская»: панорамный вид на центр города, места для уединённой работы и зоны отдыха.</li>
-                  
-                </ul>
-              </div>
-
-            </details>
-
-          
-
-        </div>
-
-      
-
-</template>
-<template id="avito-insights">  
-
-    <section
-      class="growy-detail-insights"
-      id="growy-insights"
-      aria-labelledby="growy-insights-title"
-    >
-
-      <div class="growy-detail-insights-inner">
-
-        <h2
-          class="growy-detail-insights-title"
-          id="growy-insights-title"
-        >
-          Инсайты от you at
-        </h2>
-
-
-        <!-- ПЕРЕКЛЮЧЕНИЕ ВКЛАДОК -->
-
-        <div class="growy-detail-tabs"
-             role="tablist"
-             aria-label="Разделы инсайтов">
-
-          
-
-            <button
-              id="growy-tab-stages"
-              type="button"
-              role="tab"
-              class="growy-detail-tab is-active"
-              data-internship-detail-target="tab"
-              data-tab="stages"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-stages"
-              aria-selected="true"
-              tabindex="0"
-            >
-              Этапы отбора
-            </button>
-
-          
-
-            <button
-              id="growy-tab-qualities"
-              type="button"
-              role="tab"
-              class="growy-detail-tab "
-              data-internship-detail-target="tab"
-              data-tab="qualities"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-qualities"
-              aria-selected="false"
-              tabindex="-1"
-            >
-              Что проверяют
-            </button>
-
-          
-
-            <button
-              id="growy-tab-questions"
-              type="button"
-              role="tab"
-              class="growy-detail-tab "
-              data-internship-detail-target="tab"
-              data-tab="questions"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-questions"
-              aria-selected="false"
-              tabindex="-1"
-            >
-              Вопросы на интервью
-            </button>
-
-          
-
-            <button
-              id="growy-tab-experience"
-              type="button"
-              role="tab"
-              class="growy-detail-tab "
-              data-internship-detail-target="tab"
-              data-tab="experience"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-experience"
-              aria-selected="false"
-              tabindex="-1"
-            >
-              Опыт кандидатов
-            </button>
-
-          
-
-        </div>
-
-
-        <!-- 01. ЭТАПЫ ОТБОРА -->
-
-        <div
-          id="growy-panel-stages"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="stages"
-          role="tabpanel"
-          aria-labelledby="growy-tab-stages"
-        >
-
-          <div class="growy-detail-stage-track">
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Портфолио"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="portfolio" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Портфолио
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Ваше портфолио посмотрят
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Примеры работ стоит отправить вместе с резюме. Это поможет нам оценить ваши навыки.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе HR-собес"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="hr" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      HR-собес
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Небольшой собес с HR
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Рекрутер пообщается с вами об опыте работы, ожиданиях и ответит на любые вопросы.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Тестовое"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="test" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Тестовое
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Выполнение тестового задания
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Дедлайн вы определите сами и сможете задать нам вопросы в Телеграме.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Собес с командой"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="team" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Собес с командой
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Встреча с командой
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Вы познакомитесь с продактом, исследователем и редактором, с которыми предстоит работать.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Оффер"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="offer" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Оффер
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Предложение о работе
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Если тестовое будет замечательным и мы понравимся друг другу на встречах, вы получите оффер.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-          </div>
-        </div>
-
-
-        <!-- 02. ЧТО ПРОВЕРЯЮТ -->
-
-        <div
-          id="growy-panel-qualities"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="qualities"
-          role="tabpanel"
-          aria-labelledby="growy-tab-qualities"
-          hidden
-        >
-
-          <div class="growy-detail-qualities">
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="logic" alt="" loading="lazy">
-                </div>
-
-                <h3>UX-логика</h3>
-
-              </div>
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="product" alt="" loading="lazy">
-                </div>
-
-                <h3>Продуктовое мышление</h3>
-
-              </div>
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="system" alt="" loading="lazy">
-                </div>
-
-                <h3>Работа с дизайн-системой</h3>
-
-              </div>
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="arguments" alt="" loading="lazy">
-                </div>
-
-                <h3>Аргументация решений</h3>
-
-              </div>
-
-            
-
-          </div>
-
-        </div>
-
-
-        <!-- 03. ВОПРОСЫ НА ИНТЕРВЬЮ -->
-
-        <div
-          id="growy-panel-questions"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="questions"
-          role="tabpanel"
-          aria-labelledby="growy-tab-questions"
-          hidden
-        >
-
-          <div class="growy-detail-section-intro">
-
-            <h3>
-              Вопросы, к которым стоит подготовиться
-            </h3>
-
-            <p>
-              На интервью чаще проверяют ход мысли:
-              как кандидат понимает задачу,
-              аргументирует решения и связывает
-              дизайн с продуктовой целью.
-            </p>
-
-          </div>
-
-
-          <div class="growy-detail-quiz-layout">
-
-            <!-- СПИСОК ТЕМ -->
-
-            <div
-              class="growy-detail-topics"
-              data-internship-detail-target="topics"
-              role="group"
-              aria-label="Темы вопросов"
-            ></div>
-
-
-            <!-- КАРТОЧКА ВОПРОСА -->
-
-            <div class="growy-detail-quiz-right">
-
-              <div class="growy-detail-quiz-controls">
-
-                <button
-                  class="growy-detail-quiz-arrow"
-                  type="button"
-                  data-action="click->internship-detail#previousQuestion"
-                  aria-label="Предыдущий вопрос"
-                >
-                  <svg viewBox="0 0 24 24" width="24" height="24"
-                       fill="none" stroke="currentColor"
-                       stroke-width="1.8" aria-hidden="true">
-                    <path d="m14 5-7 7 7 7M7 12h13" />
-                  </svg>
-                </button>
-
-
-                <div class="growy-detail-quiz-stack">
-
-                  <button
-                    type="button"
-                    class="growy-detail-question-card"
-                    data-internship-detail-target="questionCard"
-                    data-action="click->internship-detail#flipQuestion"
-                    aria-label="Перевернуть карточку вопроса"
-                    aria-pressed="false"
-                  >
-
-                    <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                    <span class="growy-detail-question-face growy-detail-question-front">
-
-                      <span
-                        class="growy-detail-question-category"
-                        data-internship-detail-target="questionCategory"
-                      ></span>
-
-                      <span
-                        class="growy-detail-question-main"
-                        data-internship-detail-target="questionTitle"
-                      ></span>
-
-                      <span class="growy-detail-question-hint">
-                        Нажми, чтобы увидеть разбор
-                      </span>
-
-                      <span
-                        class="growy-detail-question-position"
-                        data-internship-detail-target="questionPosition"
-                      ></span>
-
-                    </span>
-
-
-                    <!-- ОБРАТНАЯ СТОРОНА -->
-
-                    <span
-                      class="growy-detail-question-face growy-detail-question-back"
-                      aria-hidden="true"
-                    >
-
-                      <span
-                        class="growy-detail-question-category"
-                        data-internship-detail-target="questionBackCategory"
-                      ></span>
-
-                      <span class="growy-detail-question-back-copy">
-
-                        <strong
-                          data-internship-detail-target="questionCriteriaLabel"
-                        ></strong>
-
-                        <span
-                          data-internship-detail-target="questionCriteria"
-                        ></span>
-
-                        <strong>Чек-лист</strong>
-
-                        <span
-                          data-internship-detail-target="questionChecklist"
-                        ></span>
-
-                      </span>
-
-                      <span
-                        class="growy-detail-question-position"
-                        data-internship-detail-target="questionBackPosition"
-                      ></span>
-
-                    </span>
-
-                  </button>
-
-                </div>
-
-
-                <button
-                  class="growy-detail-quiz-arrow"
-                  type="button"
-                  data-action="click->internship-detail#nextQuestion"
-                  aria-label="Следующий вопрос"
-                >
-                  <svg viewBox="0 0 24 24" width="24" height="24"
-                       fill="none" stroke="currentColor"
-                       stroke-width="1.8" aria-hidden="true">
-                    <path d="m10 5 7 7-7 7M17 12H4" />
-                  </svg>
-                </button>
-
-              </div>
-
-
-              <!-- ПАГИНАЦИЯ -->
-
-              <div
-                class="growy-detail-quiz-dots"
-                data-internship-detail-target="dots"
-                aria-label="Номер вопроса"
-              ></div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-        <!-- 04. ОПЫТ КАНДИДАТОВ -->
-
-        <div
-          id="growy-panel-experience"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="experience"
-          role="tabpanel"
-          aria-labelledby="growy-tab-experience"
-          hidden
-        >
-
-          <div class="growy-detail-section-intro">
-
-            <h3>
-              Задали вопросы Алине Юсуповой
-            </h3>
-
-            <p>
-              Алина прошла отбор на стажировку 6 месяцев назад и готова поделиться опытом первых этапов
-            </p>
-
-          </div>
-
-
-          <div class="growy-detail-experience-accordions">
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Сколько времени на тестовое и что в нём проверяют?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>На тестовое дали примерно шесть дней. По ощущениям, проверяли не только то, насколько аккуратно ты рисуешь, но и весь ход мысли: как понимаешь задачу, выбираешь аудиторию, формулируешь гипотезы и объясняешь свои решения.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Что было у тебя в тестовом?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Нужно было переработать первый экран раздела «Работа» в приложении Авито и подумать, как с его помощью увеличить возвращаемость пользователей. Я сфокусировалась на тех, кто уже искал работу и возвращается продолжить поиск: добавила быстрый возврат к предыдущему запросу, рекомендации, отклики и сохранённые поиски.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Что оказалось важнее всего в тестовом?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Не количество экранов и не идеальная графика, а логика. Важно было объяснить, какую проблему решает каждый блок и почему он оказался на первом экране. Ещё помогло показать, что я проверила прототип на пользователях и увидела, где мои решения считываются не так, как я ожидала.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Кто проводит интервью: HR, дизайнер или лид команды?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Сначала у меня было отдельное интервью с HR. После него — встреча с командой, где уже подробнее обсуждали портфолио, тестовое и то, как я рассуждаю над продуктовыми задачами. На встрече были дизайнеры и представители команды, в которую искали стажёра.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Какие вопросы задавали на интервью с командой?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Просили рассказать о проектах из портфолио, своей роли и о том, как я принимала решения. Много обсуждали тестовое: почему выбрала такой сценарий, как проверяла гипотезы и по каким метрикам оценивала бы результат. Ещё давали небольшие продуктовые ситуации и просили рассуждать вслух.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Что было неожиданно?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Некоторые вопросы звучали немного странно — например, куда я добавила бы рекламный блок или как отнеслась бы к идее «рулетки вакансий». Сначала хочется сразу придумать интерфейс, но на самом деле от тебя ждут уточняющих вопросов: зачем это нужно, для кого и какую проблему должно решить.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Совет соискателю
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Не пытайтесь сразу выдать красивое готовое решение. Лучше задавайте вопросы и проговаривайте, как вы рассуждаете. Если чего-то не знаете, нормально сказать об этом и предложить, как бы вы это выяснили. На интервью намного важнее логика и адекватность, чем попытка угадать «правильный» ответ.</p>
-                </div>
-
-              </details>
-
-            
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  
-
-</template>
-<template id="yandex-description">
-<p class="growy-detail-lead">Яндекс Поиск помогает людям находить информацию, ориентироваться в сложных темах и решать повседневные задачи. Команда развивает поисковые интерфейсы и новые способы взаимодействия с искусственным интеллектом. На стажировке дизайнер участвует в проектировании пользовательских сценариев, создании прототипов и развитии дизайн-системы. Предстоит работать с компонентами в Figma, проверять решения, обсуждать гипотезы с командой и делать сложные технологии понятными пользователям.</p>      
-
-        <div class="growy-detail-accordions"
-             aria-label="Информация о стажировке">
-
-          
-
-            <details class="growy-detail-accordion">
-
-              <summary>
-                Какие задачи вас ждут
-                <span class="growy-detail-chevron"
-                      aria-hidden="true"></span>
-              </summary>
-
-              <div class="growy-detail-accordion-content">
-                <ul>
-                  
-                    <li>проектировать новые возможности Яндекс Поиска и улучшать существующие пользовательские сценарии;</li>
-                  
-                    <li>продумывать интерфейсы взаимодействия с искусственным интеллектом и различные состояния системы;</li>
-                  
-                    <li>изучать, как люди ищут информацию, и находить проблемы в пользовательском опыте;</li>
-                  
-                    <li>создавать прототипы и предлагать решения для проверки продуктовых гипотез;</li>
-                  
-                    <li>работать с компонентами в Figma, описывать их поведение и развивать дизайн-систему;</li>
-                  
-                    <li>учитывать обратную связь и совершенствовать интерфейсы после обсуждения с командой;</li>
-                  
-                    <li>взаимодействовать с дизайнерами, менеджерами продукта и разработчиками.</li>
-                  
-                </ul>
-              </div>
-
-            </details>
-
-          
-
-            <details class="growy-detail-accordion">
-
-              <summary>
-                Мы ждём, что вы
-                <span class="growy-detail-chevron"
-                      aria-hidden="true"></span>
-              </summary>
-
-              <div class="growy-detail-accordion-content">
-                <ul>
-                  
-                    <li>интересуетесь продуктовым дизайном, цифровыми сервисами и пользовательским опытом;</li>
-                  
-                    <li>уверенно работаете в Figma, умеете создавать интерфейсы и компоненты;</li>
-                  
-                    <li>понимаете принципы UX, композиции, типографики и визуальной иерархии;</li>
-                  
-                    <li>умеете продумывать пользовательские сценарии и собирать интерактивные прототипы;</li>
-                  
-                    <li>готовы исследовать задачу, задавать вопросы и аргументировать дизайн-решения;</li>
-                  
-                    <li>внимательны к деталям и учитываете разные состояния интерфейса;</li>
-                  
-                    <li>интересуетесь технологиями ИИ и хотите разбираться в новых инструментах;</li>
-                  
-                    <li>готовы принимать обратную связь и учиться у коллег;</li>
-                  
-                    <li>можете показать проекты, где понятны ваша роль, ход работы и результат.</li>
-                  
-                </ul>
-              </div>
-
-            </details>
-
-          
-
-            <details class="growy-detail-accordion">
-
-              <summary>
-                Работа у нас — это:
-                <span class="growy-detail-chevron"
-                      aria-hidden="true"></span>
-              </summary>
-
-              <div class="growy-detail-accordion-content">
-                <ul>
-                  
-                    <li>работа в продуктовой команде Яндекс Поиска в московском офисе;</li>
-                  
-                    <li>участие в развитии реальных интерфейсов и пользовательских сценариев;</li>
-                  
-                    <li>совместная работа с дизайнерами, разработчиками и менеджерами продукта;</li>
-                  
-                    <li>обратная связь от опытных коллег и поддержка в освоении задач;</li>
-                  
-                    <li>возможность развивать навыки продуктового мышления, исследований и прототипирования;</li>
-                  
-                    <li>практика работы с дизайн-системой и большим цифровым сервисом;</li>
-                  
-                    <li>знакомство с процессами проектирования, обсуждения и проверки решений;</li>
-                  
-                    <li>возможность увидеть, как дизайн влияет на опыт пользователей Поиска.</li>
-                  
-                </ul>
-              </div>
-
-            </details>
-
-          
-
-        </div>
-
-      
-
-</template>
-<template id="yandex-insights">  
-
-    <section
-      class="growy-detail-insights"
-      id="growy-insights"
-      aria-labelledby="growy-insights-title"
-    >
-
-      <div class="growy-detail-insights-inner">
-
-        <h2
-          class="growy-detail-insights-title"
-          id="growy-insights-title"
-        >
-          Инсайты от you at
-        </h2>
-
-
-        <!-- ПЕРЕКЛЮЧЕНИЕ ВКЛАДОК -->
-
-        <div class="growy-detail-tabs"
-             role="tablist"
-             aria-label="Разделы инсайтов">
-
-          
-
-            <button
-              id="growy-tab-stages"
-              type="button"
-              role="tab"
-              class="growy-detail-tab is-active"
-              data-internship-detail-target="tab"
-              data-tab="stages"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-stages"
-              aria-selected="true"
-              tabindex="0"
-            >
-              Этапы отбора
-            </button>
-
-          
-
-            <button
-              id="growy-tab-qualities"
-              type="button"
-              role="tab"
-              class="growy-detail-tab "
-              data-internship-detail-target="tab"
-              data-tab="qualities"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-qualities"
-              aria-selected="false"
-              tabindex="-1"
-            >
-              Что проверяют
-            </button>
-
-          
-
-            <button
-              id="growy-tab-questions"
-              type="button"
-              role="tab"
-              class="growy-detail-tab "
-              data-internship-detail-target="tab"
-              data-tab="questions"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-questions"
-              aria-selected="false"
-              tabindex="-1"
-            >
-              Вопросы на интервью
-            </button>
-
-          
-
-            <button
-              id="growy-tab-experience"
-              type="button"
-              role="tab"
-              class="growy-detail-tab "
-              data-internship-detail-target="tab"
-              data-tab="experience"
-              data-action="click->internship-detail#selectTab keydown->internship-detail#tabKeydown"
-              aria-controls="growy-panel-experience"
-              aria-selected="false"
-              tabindex="-1"
-            >
-              Опыт кандидатов
-            </button>
-
-          
-
-        </div>
-
-
-        <!-- 01. ЭТАПЫ ОТБОРА -->
-
-        <div
-          id="growy-panel-stages"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="stages"
-          role="tabpanel"
-          aria-labelledby="growy-tab-stages"
-        >
-
-          <div class="growy-detail-stage-track">
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Портфолио"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="portfolio" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Портфолио
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Знакомство с портфолио
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        В проектах важно показать задачу, свою роль, принятые решения и полученный результат.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе HR-собес"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="hr" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      HR-собес
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Первое знакомство
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Обсуждение мотивации, опыта, ожиданий от стажировки и интереса к продуктам Яндекса.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Тестовое"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="test" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Тестовое
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Практическая задача
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Возможный этап: спроектировать сценарий поиска или прототип интерфейса и объяснить логику решений.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Собес с командой"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="team" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Собес с командой
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Встреча с дизайнерами
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        Обсуждение портфолио, процессов работы, пользовательских задач и подхода к проектированию.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-              <button
-                type="button"
-                class="growy-detail-stage"
-                data-action="click->internship-detail#flipStage"
-                aria-label="Подробнее об этапе Оффер"
-                aria-pressed="false"
-              >
-
-                <span class="growy-detail-stage-inner">
-
-                  <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-front">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-art">
-                      <img data-art="offer" alt="" loading="lazy">
-                    </span>
-
-                    <span class="growy-detail-stage-name">
-                      Оффер
-                    </span>
-
-                  </span>
-
-
-                  <!-- ОБРАТНАЯ СТОРОНА -->
-
-                  <span class="growy-detail-stage-back">
-
-                    <span class="growy-detail-stage-toggle"
-                          aria-hidden="true"></span>
-
-                    <span class="growy-detail-stage-back-copy">
-
-                      <span class="growy-detail-stage-back-title">
-                        Предложение о работе
-                      </span>
-
-                      <span class="growy-detail-stage-back-text">
-                        После прохождения отбора команда обсуждает результаты и возможное предложение о стажировке.
-                      </span>
-
-                    </span>
-
-                  </span>
-
-                </span>
-
-              </button>
-
-            
-
-          </div>
-        </div>
-
-
-        <!-- 02. ЧТО ПРОВЕРЯЮТ -->
-
-        <div
-          id="growy-panel-qualities"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="qualities"
-          role="tabpanel"
-          aria-labelledby="growy-tab-qualities"
-          hidden
-        >
-
-          <div class="growy-detail-qualities">
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="logic" alt="" loading="lazy">
-                </div>
-
-                <h3>UX-логика</h3>
-
-              </div>
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="product" alt="" loading="lazy">
-                </div>
-
-                <h3>Продуктовое мышление</h3>
-
-              </div>
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="system" alt="" loading="lazy">
-                </div>
-
-                <h3>Работа с дизайн-системой</h3>
-
-              </div>
-
-            
-
-              <div class="growy-detail-quality">
-
-                <div class="growy-detail-quality-art">
-                  <img data-art="arguments" alt="" loading="lazy">
-                </div>
-
-                <h3>Аргументация решений</h3>
-
-              </div>
-
-            
-
-          </div>
-
-        </div>
-
-
-        <!-- 03. ВОПРОСЫ НА ИНТЕРВЬЮ -->
-
-        <div
-          id="growy-panel-questions"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="questions"
-          role="tabpanel"
-          aria-labelledby="growy-tab-questions"
-          hidden
-        >
-
-          <div class="growy-detail-section-intro">
-
-            <h3>
-              Вопросы, к которым стоит подготовиться
-            </h3>
-
-            <p>
-              На интервью чаще проверяют ход мысли:
-              как кандидат понимает задачу,
-              аргументирует решения и связывает
-              дизайн с продуктовой целью.
-            </p>
-
-          </div>
-
-
-          <div class="growy-detail-quiz-layout">
-
-            <!-- СПИСОК ТЕМ -->
-
-            <div
-              class="growy-detail-topics"
-              data-internship-detail-target="topics"
-              role="group"
-              aria-label="Темы вопросов"
-            ></div>
-
-
-            <!-- КАРТОЧКА ВОПРОСА -->
-
-            <div class="growy-detail-quiz-right">
-
-              <div class="growy-detail-quiz-controls">
-
-                <button
-                  class="growy-detail-quiz-arrow"
-                  type="button"
-                  data-action="click->internship-detail#previousQuestion"
-                  aria-label="Предыдущий вопрос"
-                >
-                  <svg viewBox="0 0 24 24" width="24" height="24"
-                       fill="none" stroke="currentColor"
-                       stroke-width="1.8" aria-hidden="true">
-                    <path d="m14 5-7 7 7 7M7 12h13" />
-                  </svg>
-                </button>
-
-
-                <div class="growy-detail-quiz-stack">
-
-                  <button
-                    type="button"
-                    class="growy-detail-question-card"
-                    data-internship-detail-target="questionCard"
-                    data-action="click->internship-detail#flipQuestion"
-                    aria-label="Перевернуть карточку вопроса"
-                    aria-pressed="false"
-                  >
-
-                    <!-- ЛИЦЕВАЯ СТОРОНА -->
-
-                    <span class="growy-detail-question-face growy-detail-question-front">
-
-                      <span
-                        class="growy-detail-question-category"
-                        data-internship-detail-target="questionCategory"
-                      ></span>
-
-                      <span
-                        class="growy-detail-question-main"
-                        data-internship-detail-target="questionTitle"
-                      ></span>
-
-                      <span class="growy-detail-question-hint">
-                        Нажми, чтобы увидеть разбор
-                      </span>
-
-                      <span
-                        class="growy-detail-question-position"
-                        data-internship-detail-target="questionPosition"
-                      ></span>
-
-                    </span>
-
-
-                    <!-- ОБРАТНАЯ СТОРОНА -->
-
-                    <span
-                      class="growy-detail-question-face growy-detail-question-back"
-                      aria-hidden="true"
-                    >
-
-                      <span
-                        class="growy-detail-question-category"
-                        data-internship-detail-target="questionBackCategory"
-                      ></span>
-
-                      <span class="growy-detail-question-back-copy">
-
-                        <strong
-                          data-internship-detail-target="questionCriteriaLabel"
-                        ></strong>
-
-                        <span
-                          data-internship-detail-target="questionCriteria"
-                        ></span>
-
-                        <strong>Чек-лист</strong>
-
-                        <span
-                          data-internship-detail-target="questionChecklist"
-                        ></span>
-
-                      </span>
-
-                      <span
-                        class="growy-detail-question-position"
-                        data-internship-detail-target="questionBackPosition"
-                      ></span>
-
-                    </span>
-
-                  </button>
-
-                </div>
-
-
-                <button
-                  class="growy-detail-quiz-arrow"
-                  type="button"
-                  data-action="click->internship-detail#nextQuestion"
-                  aria-label="Следующий вопрос"
-                >
-                  <svg viewBox="0 0 24 24" width="24" height="24"
-                       fill="none" stroke="currentColor"
-                       stroke-width="1.8" aria-hidden="true">
-                    <path d="m10 5 7 7-7 7M17 12H4" />
-                  </svg>
-                </button>
-
-              </div>
-
-
-              <!-- ПАГИНАЦИЯ -->
-
-              <div
-                class="growy-detail-quiz-dots"
-                data-internship-detail-target="dots"
-                aria-label="Номер вопроса"
-              ></div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-        <!-- 04. ОПЫТ КАНДИДАТОВ -->
-
-        <div
-          id="growy-panel-experience"
-          class="growy-detail-panel"
-          data-internship-detail-target="panel"
-          data-panel="experience"
-          role="tabpanel"
-          aria-labelledby="growy-tab-experience"
-          hidden
-        >
-
-          <div class="growy-detail-section-intro">
-
-            <h3>
-              Задали вопросы Марии Соколовой
-            </h3>
-
-            <p>
-              Мария делится опытом подготовки к отбору: от работы над портфолио до встречи с продуктовой командой
-            </p>
-
-          </div>
-
-
-          <div class="growy-detail-experience-accordions">
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Сколько времени заняла подготовка к отбору?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Я начала с портфолио: выбрала несколько проектов, в которых могла подробно объяснить задачу, свой вклад и результат. Потом повторила основы продуктового дизайна и потренировалась рассказывать о решениях. Особенно помогло подготовить примеры ситуаций, в которых пришлось менять первоначальную идею.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Что было в практическом задании?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Я разбирала сценарий поиска информации: как пользователь формулирует запрос, какие результаты ожидает увидеть и что делает, если ответ оказался недостаточно полезным. Подготовила несколько состояний интерфейса, продумала ошибки и показала, как можно проверить решение на пользователях.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Что оказалось важнее всего в задании?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Логика пользовательского сценария. Нужно было не просто сделать аккуратный экран, а объяснить, какую проблему решает каждый элемент. Я старалась показывать связь между потребностями человека, возможностями продукта и ограничениями реализации.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Кто проводит интервью: HR, дизайнер или лид команды?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Сначала было знакомство с рекрутером: обсуждали опыт и мотивацию. Затем разговор с дизайнерами, где мы подробнее разбирали портфолио и подход к продуктовым задачам.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Какие вопросы задавали на интервью с командой?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Говорили о проектах, гипотезах и проверке решений. Например, как улучшить сценарий поиска, что делать с неоднозначным запросом или как помочь человеку оценить ответ ИИ. Важно было не угадывать ответ, а рассуждать и задавать уточняющие вопросы.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Что было неожиданно?
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Я поняла, что даже привычный интерфейс поиска состоит из множества сценариев: уточнение запроса, выбор результата, ошибки, доверие к информации. Сложнее всего оказалось выбрать главное и не пытаться решить всё одновременно.</p>
-                </div>
-
-              </details>
-
-            
-
-              <details class="growy-detail-accordion growy-detail-accordion--experience">
-
-                <summary>
-                  Совет соискателю
-
-                  <span class="growy-detail-chevron"
-                        aria-hidden="true"></span>
-                </summary>
-
-                <div class="growy-detail-accordion-content">
-                  <p>Подготовьте несколько проектов, о которых можете уверенно рассказать. Покажите, как исследовали проблему, выбирали решение и проверяли результат. Если вопрос связан с ИИ, подумайте об ошибках и доверии пользователя. Не бойтесь уточнять условия задачи.</p>
-                </div>
-
-              </details>
-
-            
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-  
-
-</template>
-<footer class="growy-footer"><a class="miniapp-wordmark" href="./index.html">you at</a><div class="growy-footer-bottom"><p class="growy-footer-contact">Сервис для поиска дизайн-стажировок и подготовки к отбору.</p><p class="growy-footer-copyright">© 2026 you at</p></div></footer>
-</div></div>
-</body>
+  </body>
 </html>

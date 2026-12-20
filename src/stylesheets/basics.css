@@ -1,148 +1,235 @@
 :root {
-  --page-bg: #ededed;
+  color-scheme: dark;
+  --page-bg: #2e2e2e;
+  --surface: #515151;
+  --surface-hover: #626262;
+  --field-bg: #2e2e2e;
+  --field-focus: #202020;
+  --text: #fafafa;
+  --muted: #c6c6c6;
+  --accent: #befa36;
+  --accent-hover: #b0e932;
+  --accent-pressed: #9dd027;
+  --on-accent: #2e2e2e;
   --white: #ffffff;
-  --text: #2d2d2d;
-  --muted: #939393;
-  --green: #38b200;
-  --lime: #b5fa71;
+  --on-light: #2e2e2e;
+  --muted-on-light: #656565;
+  --border: #828282;
+  --error-bg: #4c2929;
+  --error-text: #ffbcbc;
 
-  --active-bg: #dff8c7;
-  --hover-bg: #effce7;
-
-  /* Шрифты */
-  --font-display: "DAMN", sans-serif;
-  --font-body: "Inter", sans-serif;
-
-  /* Размеры */
-  --type-h1: clamp(34px, 5.35vw, 77px);
+  --font-display: "Druk Wide Cyr", "Arial Black", sans-serif;
+  --font-body: "Inter", Arial, sans-serif;
+  --weight-display: 700;
+  --weight-body: 600;
+  --type-h1: clamp(26px, 3.3vw, 37px);
   --type-h2: 28px;
   --type-h3: 21px;
   --type-base: 16px;
   --type-description: 12px;
-
-  /* Межстрочные интервалы */
-  --line-h1: 1;
-  --line-h2: 1.1;
-  --line-h3: 1.2;
-  --line-base: 1.3;
+  --line-h1: 1.2;
+  --line-h2: 1.2;
+  --line-h3: 1.3;
+  --line-base: 1.45;
+  --content-width: 880px;
 }
 
 body {
   margin: 0;
-  background-color: var(--page-bg);
+  background: var(--page-bg);
+  color: var(--text);
   font-family: var(--font-body);
   font-size: var(--type-base);
-  font-weight: 500;
+  font-weight: var(--weight-body);
   line-height: var(--line-base);
 }
-
 h1 {
   font-family: var(--font-display);
   font-size: var(--type-h1);
-  font-weight: 400;
+  font-weight: var(--weight-display);
   line-height: var(--line-h1);
 }
-
 h2 {
-  font-family: var(--font-body);
   font-size: var(--type-h2);
-  font-weight: 500;
   line-height: var(--line-h2);
 }
-
 h3 {
-  font-family: var(--font-body);
   font-size: var(--type-h3);
-  font-weight: 500;
   line-height: var(--line-h3);
 }
-
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-body);
+  font-weight: var(--weight-body);
+}
 h4,
 .text-base {
-  font-family: var(--font-body);
   font-size: var(--type-base);
-  font-weight: 500;
   line-height: var(--line-base);
 }
-
 h5,
 .text-description {
-  font-family: var(--font-body);
   font-size: var(--type-description);
-  font-weight: 500;
   line-height: var(--line-base);
 }
-
 input,
 button,
 textarea,
 select {
-  font-family: var(--font-body);
-  font-weight: 500;
+  font: inherit;
+}
+button,
+input[type="submit"] {
+  cursor: pointer;
+}
+button:disabled,
+input:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+a {
+  color: inherit;
 }
 
-/* Общие обертки */
-.growy-page {
+.youat-page {
   min-height: 100vh;
   min-height: 100svh;
   padding: 56px 0 38px;
   background: var(--page-bg);
   color: var(--text);
-  font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
 }
-
-.growy-page *,
-.growy-page *::before,
-.growy-page *::after {
+.youat-page *,
+.youat-page *::before,
+.youat-page *::after {
   box-sizing: border-box;
 }
-
-.growy-container {
+.youat-page [hidden] {
+  display: none !important;
+}
+.youat-container {
   width: min(1136px, calc(100% - 48px));
   margin: 0 auto;
 }
-
-.growy-page img {
+.youat-page img {
   max-width: 100%;
 }
+.youat-page
+  :is(
+    a,
+    button,
+    summary,
+    input[type="submit"],
+    input[type="checkbox"],
+    input[type="radio"]
+  ):focus-visible {
+  outline: 2px dashed var(--text);
+  outline-offset: 4px;
+}
 
-.growy-header {
-  min-height: 71px;
-  padding: 0 12px;
+/* Общие поля, в том числе в стандартных формах Devise и админки. */
+.youat-page
+  :where(
+    input:not([type]),
+    input[type="text"],
+    input[type="email"],
+    input[type="search"],
+    input[type="password"],
+    input[type="tel"],
+    input[type="url"],
+    input[type="number"],
+    input[type="date"],
+    textarea,
+    select
+  ) {
+  border: 0;
+  box-shadow: none;
+  color: var(--text);
+  background-color: var(--surface);
+}
 
+.youat-page
+  :is(
+    input:not([type]),
+    input[type="text"],
+    input[type="email"],
+    input[type="search"],
+    input[type="password"],
+    input[type="tel"],
+    input[type="url"],
+    input[type="number"],
+    input[type="date"],
+    textarea,
+    select
+  ):focus {
+  outline: 0;
+  border: 0;
+  box-shadow: none;
+  background-color: var(--field-focus);
+  caret-color: currentColor;
+}
+
+/* Chromium закрашивает сохранённые данные поверх обычного background. */
+@media (forced-colors: none) {
+  .youat-page input:is(:autofill, :-webkit-autofill):is(:enabled, :read-only) {
+    --autofill-paint: var(--autofill-bg, var(--field-bg));
+    box-shadow: inset 0 0 0 1000px var(--autofill-paint);
+    -webkit-text-fill-color: var(--autofill-text, var(--text));
+    caret-color: var(--autofill-text, var(--text));
+  }
+
+  .youat-page input:is(:autofill, :-webkit-autofill):focus {
+    --autofill-paint: var(--field-focus);
+    box-shadow: inset 0 0 0 1000px var(--autofill-paint);
+  }
+
+  .youat-page :is(input, textarea)::selection {
+    color: #fafafa;
+    background: #626262;
+  }
+}
+
+@media (forced-colors: active) {
+  .youat-page :is(input, textarea, select):focus-visible {
+    outline: 2px solid Highlight !important;
+    outline-offset: 2px;
+  }
+}
+
+/* Шапка и меню. */
+.youat-header {
+  min-height: 76px;
+  padding: 12px;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-
-  background: var(--white);
+  background: var(--surface);
   border-radius: 15px;
 }
-
-.growy-logo {
+.youat-logo {
   display: inline-flex;
   align-items: center;
   width: fit-content;
   text-decoration: none;
 }
-
-.growy-logo img {
+.youat-logo img {
   display: block;
   height: auto;
 }
-
-.growy-logo-header img {
-  width: 91px;
+.youat-logo-header img {
+  width: 102px;
+  max-height: 44px;
+  object-fit: contain;
 }
-
-.growy-nav {
+.youat-nav {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
 }
-
-.growy-nav a {
+.youat-nav a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -150,69 +237,57 @@ select {
   padding: 10px 12px;
   border-radius: 10px;
   color: var(--text);
-  background: transparent;
+  background: var(--page-bg);
   text-decoration: none;
   white-space: nowrap;
   transition:
-    color 0.2s ease,
-    background-color 0.2s ease;
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+.youat-nav a:hover {
+  background: var(--surface-hover);
+}
+.youat-nav a.is-active {
+  color: var(--on-accent);
+  background: var(--accent);
+}
+.youat-nav a.is-active:hover {
+  background: var(--accent-hover);
 }
 
-.growy-nav a:hover {
-  color: var(--green);
-  background-color: var(--hover-bg);
-}
-
-.growy-nav a.is-active {
-  color: var(--green);
-  background-color: var(--active-bg);
-}
-
-.growy-nav a.is-active:hover {
-  color: #2d9400;
-  background-color: #d7f5b8;
-}
-
-.growy-footer {
+/* Футер. */
+.youat-footer {
   width: 100%;
-  max-width: 880px;
+  max-width: var(--content-width);
   margin: 72px auto 0;
 }
-
-.growy-logo-footer img {
-  width: 150px;
+.youat-logo-footer img {
+  width: 48px;
 }
-
-.growy-footer-bottom {
+.youat-footer-bottom {
   margin-top: 18px;
-
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
   gap: 24px;
 }
-
-.growy-footer-contact,
-.growy-footer-copyright {
+.youat-footer-contact,
+.youat-footer-copyright {
   margin: 0;
-  color: var(--muted);
+  color: var(--text);
 }
-
-.growy-footer-contact {
-  max-width: 650px;
+.youat-footer-contact {
+  max-width: 470px;
 }
-
-.growy-footer-contact a {
+.youat-footer-contact a {
   color: inherit;
   text-decoration: none;
   white-space: nowrap;
 }
-
-.growy-footer-contact a:hover {
-  color: var(--green);
+.youat-footer-contact a:hover {
+  color: var(--accent);
 }
-
-.growy-footer-copyright {
+.youat-footer-copyright {
   flex-shrink: 0;
   white-space: nowrap;
 }
@@ -229,182 +304,159 @@ select {
   border: 0;
 }
 
-/* Стили для модального окна */
-.consent-dialog {
-  padding: 0;
-  border: none;
-  border-radius: 12px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
-  max-width: 580px;
-  width: 90%;
-  margin: auto;
-
-  font-family: var(--font-body);
-  color: var(--text);
-}
-
-.consent-dialog::backdrop {
-  background: rgba(0, 0, 0, 0.5);
-  backdrop-filter: blur(3px);
-}
-
-.consent-content {
-  padding: 32px;
-  text-align: left;
-}
-
-.consent-content h2 {
-  margin-top: 0;
-  margin-bottom: 16px;
-  font-family: var(--font-body);
-  font-size: 24px;
-  font-weight: 500;
-  line-height: var(--line-h2);
-  color: var(--text);
-}
-
-.consent-content p {
-  font-size: var(--type-base);
-  font-weight: 500;
-  line-height: var(--line-base);
-  margin-bottom: 24px;
-  color: var(--text);
-}
-
-.consent-label {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  margin-bottom: 16px;
-  cursor: pointer;
-  font-size: var(--type-base);
-  font-weight: 500;
-  line-height: var(--line-base);
-  color: var(--text);
-}
-
-.consent-label input[type="checkbox"] {
-  width: 20px;
-  height: 20px;
+/* Существующее окно согласия на подписку. */
+.youat-page input[type="checkbox"] {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 19px;
+  height: 19px;
   margin: 0;
-  flex-shrink: 0;
-  cursor: pointer;
-  accent-color: var(--text);
-}
-
-.consent-label u {
-  text-decoration: underline;
-  text-decoration-color: var(--text);
+  border: 1.5px solid var(--text);
+  border-radius: 4px;
+  background: transparent;
   cursor: pointer;
 }
 
-.consent-save-btn {
-  width: 100%;
-  padding: 16px;
-  margin-top: 16px;
-  border: none;
-  border-radius: 8px;
-  background-color: #d9d9d9;
-  color: var(--white);
-
-  font-family: var(--font-body);
-  font-size: var(--type-base);
-  font-weight: 500;
-
-  cursor: not-allowed;
-  transition: background-color 0.2s ease;
+.youat-page input[type="checkbox"]:checked {
+  border-color: #aaa;
+  background: #999;
 }
 
-.consent-save-btn:not(:disabled) {
-  background-color: var(--text);
-  cursor: pointer;
+.youat-page input[type="checkbox"]:checked::after {
+  content: "";
+  width: 11px;
+  height: 7px;
+  border-left: 2px solid var(--text);
+  border-bottom: 2px solid var(--text);
+  transform: translateY(-1px) rotate(-45deg);
 }
 
-.consent-save-btn:not(:disabled):hover {
-  background-color: #191919;
+@media (forced-colors: active) {
+  .youat-page input[type="checkbox"] {
+    appearance: auto;
+  }
+  .youat-page input[type="checkbox"]:checked::after {
+    content: none;
+  }
 }
 
-.consent-label a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.consent-label a:hover {
-  color: var(--green);
-}
-
-/* Адаптив для шапки, меню и футера */
 @media (max-width: 1000px) {
-  .growy-page {
+  .youat-page {
     padding-top: 28px;
   }
-  .growy-header {
+  .youat-header {
     grid-template-columns: auto 1fr;
     gap: 20px;
   }
-  .growy-nav {
+  .youat-nav {
     justify-content: flex-end;
     gap: 4px;
   }
-  .growy-nav a {
+  .youat-nav a {
     padding-right: 10px;
     padding-left: 10px;
   }
 }
-
 @media (max-width: 700px) {
-  .growy-page {
+  .youat-page {
     padding: 16px 0 24px;
   }
-  .growy-container {
+  .youat-container {
     width: calc(100% - 28px);
   }
-  .growy-header {
+  .youat-header {
     min-height: 0;
     padding: 16px 12px;
     display: flex;
     flex-direction: column;
-    align-items: center;
     gap: 16px;
     border-radius: 13px;
   }
-  .growy-logo-header img {
-    width: 91px;
-  }
-  .growy-nav {
+  .youat-nav {
     width: 100%;
     flex-wrap: wrap;
     justify-content: center;
     gap: 8px;
   }
-  .growy-nav a {
-    min-height: 38px;
+  .youat-nav a {
+    min-height: 40px;
     padding: 9px 10px;
   }
-  .growy-footer {
+  .youat-footer {
     margin-top: 42px;
   }
-  .growy-logo-footer img {
-    width: 125px;
+  .youat-footer-contact {
+    max-width: 322px;
   }
-  .growy-footer-bottom {
-    margin-top: 18px;
+  .youat-footer-bottom {
     align-items: flex-start;
     flex-direction: column;
     gap: 14px;
   }
+  .consent-content {
+    padding: 24px;
+  }
 }
-
 @media (max-width: 360px) {
-  .growy-container {
+  .youat-container {
     width: calc(100% - 20px);
   }
-  .growy-nav {
+  .youat-nav {
     gap: 4px;
   }
-  .growy-nav a {
+  .youat-nav a {
     padding-right: 8px;
     padding-left: 8px;
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  .youat-page *,
+  .youat-page *::before,
+  .youat-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Состояния основных действий YOU AT. */
+.youat-page
+  :is(
+    .youat-about-button,
+    .youat-hero-button,
+    .youat-subscribe-form button,
+    .youat-subscribe-form input[type="submit"],
+    .consent-save-btn,
+    .youat-nav a.is-active,
+    .youat-profile-edit-button,
+    .youat-profile-empty-link,
+    .youat-invite-submit,
+    .youat-login-submit,
+    .youat-detail-heart,
+    .youat-detail-btn--lime,
+    .youat-detail-tab.is-active,
+    .youat-discussion__button,
+    .youat-discussion__filter.is-active,
+    .internships-search-submit,
+    .internships-search-find,
+    .internships-subscribe-button,
+    .internships-empty button,
+    .internships-save-confirm,
+    .internships-suggestion.is-selected
+  ):not(:disabled):is(:hover, :active) {
+  background-color: var(--button-interaction, var(--accent-hover));
+  color: var(--on-accent);
+}
+
+.youat-page :is(button, a, input[type="submit"]):active {
+  --button-interaction: var(--accent-pressed);
+}
+
+.youat-discussion__kind:hover input:checked + span {
+  background-color: var(--accent-hover);
+}
+.youat-discussion__kind:active input:checked + span {
+  background-color: var(--accent-pressed);
 }

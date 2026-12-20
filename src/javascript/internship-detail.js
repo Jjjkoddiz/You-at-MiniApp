@@ -377,7 +377,7 @@ export default class InternshipDetail {
       const button = document.createElement("button");
 
       button.type = "button";
-      button.className = "growy-detail-topic";
+      button.className = "youat-detail-topic";
       button.setAttribute("aria-pressed", String(index === 0));
 
       button.addEventListener("click", () => this.setTopic(index));
@@ -435,11 +435,11 @@ export default class InternshipDetail {
     card.setAttribute("aria-pressed", String(this.questionFlipped));
 
     card
-      .querySelector(".growy-detail-question-front")
+      .querySelector(".youat-detail-question-front")
       .setAttribute("aria-hidden", String(this.questionFlipped));
 
     card
-      .querySelector(".growy-detail-question-back")
+      .querySelector(".youat-detail-question-back")
       .setAttribute("aria-hidden", String(!this.questionFlipped));
   }
 
@@ -469,7 +469,7 @@ export default class InternshipDetail {
     // АКТИВНАЯ ТЕМА
 
     this.topicsTarget
-      .querySelectorAll(".growy-detail-topic")
+      .querySelectorAll(".youat-detail-topic")
       .forEach((button, i) => {
         const active = i === this.topicIndex;
 
@@ -485,7 +485,7 @@ export default class InternshipDetail {
       const dot = document.createElement("button");
 
       dot.type = "button";
-      dot.className = "growy-detail-quiz-dot";
+      dot.className = "youat-detail-quiz-dot";
 
       dot.classList.toggle("is-active", i === this.questionIndex);
 
